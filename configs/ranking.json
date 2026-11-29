@@ -1,0 +1,7 @@
+{
+  "seed": 731,
+  "features": {"ngram_range": [2, 5], "max_features": 12000, "interaction_features": 8192},
+  "optimization": {"max_iter": 1000, "tolerance": 1e-7},
+  "grid": {"rho": [0.001, 0.01], "lambda_rev": [0.1, 1.0], "mu_inv": [0.1, 1.0], "margin": [1.0]},
+  "bootstrap_samples": 10000
+}

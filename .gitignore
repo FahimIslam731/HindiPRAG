@@ -10,3 +10,5 @@ releases/
 *-backup.json
 *-crosswalk.csv
 *_crosswalk.csv
+runs/
+.venv/

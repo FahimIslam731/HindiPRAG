@@ -1,6 +1,6 @@
 # HindiPRAG — annotation-ready engineering and draft dataset
 
-**Status:** **Annotation-ready infrastructure; dataset draft, pre-annotation and not frozen.** This repository does **not** contain human preference ground truth or completed model experiments. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
+**Status:** **Annotation-ready infrastructure; dataset draft, pre-annotation and not frozen.** This repository does **not** contain human preference ground truth or completed human-evaluated model experiments. A separately labeled rule-based proof of concept is documented below. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
 
 ## What's included
 
@@ -56,3 +56,17 @@ The script checks record shape, ordering, completeness, candidate tags, JSON/JSO
 The import, blinded reviewer UI, coverage, grouped splits, backup/restore and fixed-pair freeze-gate software are implemented. Reviewer 1 covers 800 contexts; independent Reviewer 2 covers 416. No genuine preference judgments have been collected. The actual dataset remains unfrozen pending genuine annotations, independence evidence, required adjudications and documented fixed-pair mapping approval.
 
 Run `python3 -B -m unittest discover -s tests -v` with Python 3.9+ and Node.js 18+. Tests generate synthetic answers only in temporary directories. See `docs/stage2/annotation_handoff.md` for private packet preparation and `docs/stage2/verification.md` for verification limits. Generated packets, answers, crosswalks and releases belong outside this public repository. Only packet-free interface source is published under `web/annotation/`.
+
+## CPU modeling and evaluation
+
+The ranking implementation is now available under `hindiprag/`: shared sparse features, B1/B2/M1/M2, validation-only model selection, held-out JRA/SC evaluation, paired statistics, and saved model artifacts. Optional commands support checkpointed Qwen generation, identical-pool reranking, and blinded human-rating preparation/analysis.
+
+```bash
+python3 -m pip install -r requirements-modeling.txt
+python3 -m hindiprag --help
+python3 -B -m unittest discover -s tests -v
+```
+
+See [the modeling workflow](docs/modeling.md) for commands, assumptions, tests and remaining dependencies. Training requires a genuine frozen release; the current draft has no preference ground truth. A separately labeled rule-based proof of concept has run; no human-evaluated model results are claimed. Generation plumbing is tested with a fake backend; actual Qwen inference remains unverified. The optional sentiment ablation still needs labels and implementation.
+
+A completed exploratory run and suggested team update are in [weak-supervision progress](docs/weak_supervision_progress.md). Reproduce with `python3 -m hindiprag weak-poc --output runs/weak-poc-new`. This mode keeps synthetic targets separate from human annotation and does not bypass the genuine-release gate.
