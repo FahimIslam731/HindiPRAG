@@ -1,0 +1,15 @@
+{
+  "status": "EXPLORATORY_WEAK_SUPERVISION_PROTOCOL",
+  "date": "2026-12-02",
+  "authorization": "User requested completion after adopting all-acceptable interpretation of human ties.",
+  "human_interpretation": "Tie sets endorse acceptable alternatives; do not provide strict rankings within those sets.",
+  "judge_role": "GPT-4.1 model preferences are separate weak targets, not human preference ground truth.",
+  "original_screening": "Failed exact-set and three-way tie checks; preserved unchanged. Expansion is a new exploratory scope, not a passing original pilot.",
+  "pair": ["A", "B"],
+  "splits": "Existing grouped 120/30/50; pilot entirely training",
+  "selection": "Original SC/JRA/strict accuracy if validation SC and training reversal populations exist. Otherwise validation strict-context accuracy, then first grid entry; identify this fallback explicitly. Empty reversal loss is zero, not invented supervision.",
+  "generation": "Attempt pinned Qwen3-0.6B GGUF non-thinking generation, 64 tokens, three candidates, original 30-family test subset; training-only one-family feasibility pilot first. B0 first sample, M1/M2 same pools. Quantization/runtime deviation documented.",
+  "generation_evaluation": "No human ratings invented. Report operational diagnostics, selection changes and examples; optional independent model judgment remains AI-only if used.",
+  "sentiment": "Omitted: supporting optional study lacks grouped human sentiment labels.",
+  "report": "Final exploratory report with limitations, proposal deviations, actual denominators, reproducible artifacts and presenter handoff; slides excluded."
+}

@@ -1,0 +1,23 @@
+{
+  "base_url": "http://127.0.0.1:8765/v1",
+  "model": "hindiprag-judge",
+  "model_identity": "Qwen3-4B-Instruct-2507, bartowski Q4_K_M, revision ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+  "api_key_env": null,
+  "temperature": 0,
+  "max_tokens": 256,
+  "seed": 731,
+  "timeout_seconds": 180,
+  "order_audit_contexts": 24,
+  "experiment_pair": [
+    "A",
+    "B"
+  ],
+  "gates": {
+    "exact_top_set_agreement": 0.6,
+    "informative_exact_agreement": 0.6,
+    "all_three_tie_recall": 0.5,
+    "order_consistency": 0.8
+  },
+  "weights_sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+  "runtime": "llama.cpp b12921 / 08dc1cea9; macOS arm64; Metal"
+}

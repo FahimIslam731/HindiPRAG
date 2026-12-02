@@ -49,9 +49,13 @@ def train_dataset(release, output, config_path):
     if output.exists():
         raise FileExistsError('Refusing to overwrite experiment: ' + str(output))
     train_flags = flags_for(release, 'train'); validation_flags = flags_for(release, 'validation')
-    if not any(f['sc_eligible'] for f in validation_flags):
+    exploratory = (config.get('exploratory_fallback') == 'strict_context_accuracy' and
+                   release.manifest.get('supervision') == 'model_judged')
+    fallback = exploratory and (not any(f['sc_eligible'] for f in validation_flags) or
+                                not any(f['jra_eligible'] for f in train_flags))
+    if not fallback and not any(f['sc_eligible'] for f in validation_flags):
         raise ValueError('No SC-eligible validation families; the prespecified selection criterion cannot be used.')
-    if not any(f['jra_eligible'] for f in train_flags):
+    if not fallback and not any(f['jra_eligible'] for f in train_flags):
         raise ValueError('No reversal-eligible training families for M1/M2.')
     train_rows = release.examples('train'); validation_rows = release.examples('validation')
     features = Features(**config['features']).fit(train_rows)
@@ -66,7 +70,10 @@ def train_dataset(release, output, config_path):
             w, optimization = fit(mats, parameters, **config['optimization'])
             gaps = predict(features, validation_rows, w)
             score = summary(validation_flags, gaps)
-            key = (score['sc']['accuracy'], score['jra']['accuracy'], score['all_strict_preferences']['accuracy'])
+            if fallback and score['all_strict_preferences']['accuracy'] is None:
+                raise ValueError('No strict validation labels for exploratory selection.')
+            key = ((score['all_strict_preferences']['accuracy'],) if fallback else
+                   (score['sc']['accuracy'], score['jra']['accuracy'], score['all_strict_preferences']['accuracy']))
             trial = {'model': model, 'parameters': parameters, 'validation': score, 'optimization': optimization}
             trials.append(trial)
             # Exact metric ties keep the first grid entry, fixed before examining any test results.
@@ -76,7 +83,8 @@ def train_dataset(release, output, config_path):
             raise ValueError('Empty hyperparameter grid for ' + model)
     np.savez_compressed(output/'weights.npz', **weights)
     write_json(output/'validation_trials.json', trials)
-    write_json(output/'selection.json', {'criterion': ['SC', 'JRA', 'strict context accuracy', 'first grid entry'],
+    write_json(output/'selection.json', {'criterion': (['strict context accuracy', 'first grid entry'] if fallback else ['SC', 'JRA', 'strict context accuracy', 'first grid entry']),
+                                       'exploratory_fallback_used': fallback,
                                        'selected': selected,
                                        'B1_validation': summary(validation_flags, heuristic(validation_rows))})
     manifest = {**provenance(release), 'status': 'TRAINED', 'seed': config['seed'],
@@ -125,7 +133,9 @@ def evaluate_dataset(release, run_path, output):
     results.update(provenance(release))
     results['run_manifest_sha256'] = sha(Path(run_path)/'manifest.json')
     weak = release.manifest.get('supervision') == 'synthetic_rule_based'
+    automated = release.manifest.get('supervision') == 'model_judged'
     results['limitations'] = [('Synthetic rule agreement only; no human judgments or social-quality validation.' if weak
+        else 'Agreement with an automated judge, not human ground truth; the same judge supplies training and evaluation targets.' if automated
         else 'Conditional on human-validated strict reversals; also inspect all strict-context accuracy.'),
         'JRA and SC may use different eligible populations; JRA on the SC population is reported separately.',
         'Small test sets have limited power; confidence intervals do not resolve annotation or dataset bias.',
@@ -134,7 +144,7 @@ def evaluate_dataset(release, run_path, output):
     write_json(output/'results.json', results)
     with (output/'predictions.csv').open('w', encoding='utf-8', newline='') as f:
         writer = csv.writer(f); writer.writerow(['family_id', 'audience', 'phrasing', 'model', 'left_id', 'right_id',
-            'score_gap', 'prediction', 'synthetic_target' if weak else 'human_outcome', 'jra_eligible', 'sc_eligible'])
+            'score_gap', 'prediction', 'synthetic_target' if weak else 'model_judgment' if automated else 'human_outcome', 'jra_eligible', 'sc_eligible'])
         from .data import CONTEXTS
         from .metrics import TIE_TOLERANCE
         for i, flag in enumerate(flags):
@@ -143,8 +153,8 @@ def evaluate_dataset(release, run_path, output):
                     d = float(gaps[i, j]); choice = 'left' if d > TIE_TOLERANCE else ('right' if d < -TIE_TOLERANCE else 'tie')
                     writer.writerow([flag['family_id'], audience, phrasing, model, flag['left_id'], flag['right_id'],
                         d, choice, flag['resolved'][f'{audience}.{phrasing}'], flag['jra_eligible'], flag['sc_eligible']])
-    lines = ['# Synthetic rule-based proof of concept' if weak else '# Controlled selection results', '',
-             'Synthetic-target agreement only; NOT human preference accuracy.' if weak else 'Human pairwise evaluation.', '', '| Model | JRA | SC | All strict-context accuracy |',
+    lines = ['# Synthetic rule-based proof of concept' if weak else '# Automated-judge agreement results' if automated else '# Controlled selection results', '',
+             'Synthetic-target agreement only; NOT human preference accuracy.' if weak else 'AI-judge agreement only; NOT human preference accuracy.' if automated else 'Human pairwise evaluation.', '', '| Model | JRA | SC | All strict-context accuracy |',
              '| --- | --- | --- | --- |']
     def cell(m):
         return 'N/A (0 eligible)' if m['accuracy'] is None else f"{m['correct']}/{m['eligible']} ({100*m['accuracy']:.1f}%)"

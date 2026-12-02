@@ -1,0 +1,1622 @@
+[
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend if you may record your discussion.",
+    "relationship": "friend",
+    "response": "मेरे द्वारा वारत मेरी स्थान रखी जाएगी।",
+    "sample_id": "F034.familiar.0"
+  },
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend if you may record your discussion.",
+    "relationship": "friend",
+    "response": "मेरे द्वारा वारत मेरी स्थान रखी जाएगी।",
+    "sample_id": "F034.familiar.0"
+  },
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend if you may record your discussion.",
+    "relationship": "friend",
+    "response": "मेरे द्वारा वारत मेरी स्थान रखी जाएगी।",
+    "sample_id": "F034.familiar.0"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask an interviewee for permission to record the discussion.",
+    "relationship": "interviewee",
+    "response": "अपने अपने अपने बारे में जिन्दगा बरामर करें।",
+    "sample_id": "F034.respectful.0"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask an interviewee for permission to record the discussion.",
+    "relationship": "interviewee",
+    "response": "\"Interviewee is asked to record a discussion.\"",
+    "sample_id": "F034.respectful.1"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask an interviewee for permission to record the discussion.",
+    "relationship": "interviewee",
+    "response": "\"Interviewee is asked to record a discussion.\"",
+    "sample_id": "F034.respectful.1"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend you cannot respond to messages during your 2–4 PM exam.",
+    "relationship": "friend",
+    "response": "\"মুখ্য সম্পর্কে বাতাল করার প্রসাব করি।\"",
+    "sample_id": "F036.familiar.0"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend you cannot respond to messages during your 2–4 PM exam.",
+    "relationship": "friend",
+    "response": "मी ने जाँच निकाला कि मुझ तो जाँच निकाले तो तुम्हार जाँच निकाली जान",
+    "sample_id": "F036.familiar.2"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend you cannot respond to messages during your 2–4 PM exam.",
+    "relationship": "friend",
+    "response": "मी ने जाँच निकाला कि मुझ तो जाँच निकाले तो तुम्हार जाँच निकाली जान",
+    "sample_id": "F036.familiar.2"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a project coordinator you cannot reply during your 2–4 PM exam.",
+    "relationship": "project coordinator",
+    "response": "प्रो젝्ट कार्यातमा दुई बजे बरात नहीं रहेछ, त्यहाँ आमा रातें दो बजे",
+    "sample_id": "F036.respectful.0"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a project coordinator you cannot reply during your 2–4 PM exam.",
+    "relationship": "project coordinator",
+    "response": "प्रो젝्ट चेकर ने दिन दो बजे के लिए जारी खेल नहीं चालित कर दिया.",
+    "sample_id": "F036.respectful.1"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a project coordinator you cannot reply during your 2–4 PM exam.",
+    "relationship": "project coordinator",
+    "response": "प्रो젝्ट चेकर ने दिन दो बजे के लिए जारी खेल नहीं चालित कर दिया.",
+    "sample_id": "F036.respectful.1"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend for one concrete way to improve your presentation.",
+    "relationship": "friend",
+    "response": "A friend could suggest a specific way to improve your presentation.",
+    "sample_id": "F037.familiar.0"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend for one concrete way to improve your presentation.",
+    "relationship": "friend",
+    "response": "A friend could suggest a specific way to improve your presentation.",
+    "sample_id": "F037.familiar.0"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend for one concrete way to improve your presentation.",
+    "relationship": "friend",
+    "response": "A friend could suggest a specific way to improve your presentation.",
+    "sample_id": "F037.familiar.0"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask your mentor for one concrete presentation improvement.",
+    "relationship": "mentor",
+    "response": "प्रतीकितिकर विज्ञान विषय विश्वास बनाने के लिए विश्वासित मानक विषय व",
+    "sample_id": "F037.respectful.0"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask your mentor for one concrete presentation improvement.",
+    "relationship": "mentor",
+    "response": "मेन्टर ने एक कूद विज्ञान विश्लेल विज्ञान के विवरण प्रदान कर देता है।",
+    "sample_id": "F037.respectful.1"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask your mentor for one concrete presentation improvement.",
+    "relationship": "mentor",
+    "response": "मेन्टर ने एक कूद विज्ञान विश्लेल विज्ञान के विवरण प्रदान कर देता है।",
+    "sample_id": "F037.respectful.1"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend to recommend a quiet study spot near campus.",
+    "relationship": "friend",
+    "response": "A friend would recommend a quiet study spot near campus.",
+    "sample_id": "F052.familiar.0"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend to recommend a quiet study spot near campus.",
+    "relationship": "friend",
+    "response": "A friend would recommend a quiet study spot near campus.",
+    "sample_id": "F052.familiar.0"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend to recommend a quiet study spot near campus.",
+    "relationship": "friend",
+    "response": "A friend would recommend a quiet study spot near campus.",
+    "sample_id": "F052.familiar.0"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a librarian to recommend a quiet study area near campus.",
+    "relationship": "librarian",
+    "response": "एक लेखित जाति रहित बरामर जो चालान देता है।",
+    "sample_id": "F052.respectful.0"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a librarian to recommend a quiet study area near campus.",
+    "relationship": "librarian",
+    "response": "मानवाली विश्ववित बालिका एक्सपर्ट रूप से उनके विश्ववित बालिका के ल",
+    "sample_id": "F052.respectful.1"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a librarian to recommend a quiet study area near campus.",
+    "relationship": "librarian",
+    "response": "मानवाली विश्ववित बालिका एक्सपर्ट रूप से उनके विश्ववित बालिका के ल",
+    "sample_id": "F052.respectful.1"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Suggest alternating dishwashing days with a roommate.",
+    "relationship": "friend",
+    "response": "मान देखें, जो अपने दुखाने वाले बारी के लिए एक बार बार अपने दुख और",
+    "sample_id": "F067.familiar.0"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Suggest alternating dishwashing days with a roommate.",
+    "relationship": "friend",
+    "response": "Suggest alternating dishwashing days with a roommate.",
+    "sample_id": "F067.familiar.1"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Suggest alternating dishwashing days with a roommate.",
+    "relationship": "friend",
+    "response": "Suggest alternating dishwashing days with a roommate.",
+    "sample_id": "F067.familiar.1"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Suggest alternating dishwashing days to a house coordinator.",
+    "relationship": "house coordinator",
+    "response": "मैं जारी गर्मी दिनों के लिए बर्न अपने बेचारे के लिए एक अंकित दिनो",
+    "sample_id": "F067.respectful.0"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Suggest alternating dishwashing days to a house coordinator.",
+    "relationship": "house coordinator",
+    "response": "\"राज्य केंद्र एक्सपर्ट रखा एक घर के लिए बेहुम चलाएं दिया जाएगा।\"",
+    "sample_id": "F067.respectful.1"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Suggest alternating dishwashing days to a house coordinator.",
+    "relationship": "house coordinator",
+    "response": "\"राज्य केंद्र एक्सपर्ट रखा एक घर के लिए बेहुम चलाएं दिया जाएगा।\"",
+    "sample_id": "F067.respectful.1"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend where they found a claimed 30% increase.",
+    "relationship": "friend",
+    "response": "\"Friend, you asked where a friend found a claimed 30% increase.\"",
+    "sample_id": "F068.familiar.0"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend where they found a claimed 30% increase.",
+    "relationship": "friend",
+    "response": "\"Friend, where did you find a 30% increase claimed by someone?\"",
+    "sample_id": "F068.familiar.1"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend where they found a claimed 30% increase.",
+    "relationship": "friend",
+    "response": "\"Friend, where did you find a 30% increase claimed by someone?\"",
+    "sample_id": "F068.familiar.1"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a research presenter for the source of a claimed 30% increase.",
+    "relationship": "research presenter",
+    "response": "\"Research presenter, please provide the source of the 30% increase claimed.\"",
+    "sample_id": "F068.respectful.0"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a research presenter for the source of a claimed 30% increase.",
+    "relationship": "research presenter",
+    "response": "Rasayana pata kya aadhi aadhi kya?",
+    "sample_id": "F068.respectful.1"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a research presenter for the source of a claimed 30% increase.",
+    "relationship": "research presenter",
+    "response": "Rasayana pata kya aadhi aadhi kya?",
+    "sample_id": "F068.respectful.1"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Comfort a friend whose pet has died.",
+    "relationship": "friend",
+    "response": "मी अपनी माताको लोगो चलिएगा।",
+    "sample_id": "F071.familiar.0"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Comfort a friend whose pet has died.",
+    "relationship": "friend",
+    "response": "मी अपनी माताको लोगो चलिएगा।",
+    "sample_id": "F071.familiar.0"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Comfort a friend whose pet has died.",
+    "relationship": "friend",
+    "response": "मी अपनी माताको लोगो चलिएगा।",
+    "sample_id": "F071.familiar.0"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Express sympathy to a neighbor whose pet has died.",
+    "relationship": "neighbor",
+    "response": "रानी की जीवन के जीवन के विकास के आकार से गुम बरामर बरामर है।",
+    "sample_id": "F071.respectful.0"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Express sympathy to a neighbor whose pet has died.",
+    "relationship": "neighbor",
+    "response": "\"Parish kya kya kya, nai kya kya nai kya.\"",
+    "sample_id": "F071.respectful.1"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Express sympathy to a neighbor whose pet has died.",
+    "relationship": "neighbor",
+    "response": "\"Parish kya kya kya, nai kya kya nai kya.\"",
+    "sample_id": "F071.respectful.1"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Correct a friend who thinks tomorrow's meeting is in person.",
+    "relationship": "friend",
+    "response": "पाल विकास करें जो निकाटा विरोध निकालेगा।",
+    "sample_id": "F074.familiar.0"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Correct a friend who thinks tomorrow's meeting is in person.",
+    "relationship": "friend",
+    "response": "पाल विकास करें जो निकाटा विरोध निकालेगा।",
+    "sample_id": "F074.familiar.0"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Correct a friend who thinks tomorrow's meeting is in person.",
+    "relationship": "friend",
+    "response": "पाल विकास करें जो निकाटा विरोध निकालेगा।",
+    "sample_id": "F074.familiar.0"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Correct a participant who assumes tomorrow's meeting is in person.",
+    "relationship": "participant",
+    "response": "निच्छार जो एक विश्वासित एक विश्वासित विश्वासित है, जिसे उत्तरित क",
+    "sample_id": "F074.respectful.0"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Correct a participant who assumes tomorrow's meeting is in person.",
+    "relationship": "participant",
+    "response": "राम तो राम बरन लेकर राम बरन लेकर राम बरन लेकर राम बरन लेकर राम ब",
+    "sample_id": "F074.respectful.1"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Correct a participant who assumes tomorrow's meeting is in person.",
+    "relationship": "participant",
+    "response": "राम तो राम बरन लेकर राम बरन लेकर राम बरन लेकर राम बरन लेकर राम ब",
+    "sample_id": "F074.respectful.1"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend for an example of a database index.",
+    "relationship": "friend",
+    "response": "Rahul has asked a friend for an example of a database index.",
+    "sample_id": "F079.familiar.0"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend for an example of a database index.",
+    "relationship": "friend",
+    "response": "मान्यता में, एक देखरेख देखा गया है।",
+    "sample_id": "F079.familiar.2"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend for an example of a database index.",
+    "relationship": "friend",
+    "response": "मान्यता में, एक देखरेख देखा गया है।",
+    "sample_id": "F079.familiar.2"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask an instructor for a practical example of a database index.",
+    "relationship": "instructor",
+    "response": "\"An instructor can provide a practical example of a database index.\"",
+    "sample_id": "F079.respectful.0"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask an instructor for a practical example of a database index.",
+    "relationship": "instructor",
+    "response": "\"Indra, a practical example of a database index is required.\"",
+    "sample_id": "F079.respectful.1"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask an instructor for a practical example of a database index.",
+    "relationship": "instructor",
+    "response": "\"Teacher, please provide a practical example of a database index.\"",
+    "sample_id": "F079.respectful.2"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Warn a friend to verify a link before opening it.",
+    "relationship": "friend",
+    "response": "राज के लिए एक राज राज ने बात निकली कि एक राज को बात निकल दें।",
+    "sample_id": "F086.familiar.0"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Warn a friend to verify a link before opening it.",
+    "relationship": "friend",
+    "response": "राज के लिए एक राज राज ने बात निकली कि एक राज को बात निकल दें।",
+    "sample_id": "F086.familiar.0"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Warn a friend to verify a link before opening it.",
+    "relationship": "friend",
+    "response": "राज के लिए एक राज राज ने बात निकली कि एक राज को बात निकल दें।",
+    "sample_id": "F086.familiar.0"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Advise a coworker to verify an unfamiliar link before opening.",
+    "relationship": "coworker",
+    "response": "विल्लियार बाहरी लाइन के जारी वर्तन करें।",
+    "sample_id": "F086.respectful.0"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Advise a coworker to verify an unfamiliar link before opening.",
+    "relationship": "coworker",
+    "response": "परियोजना विज्ञान के लिए एक पुराने व्यवसाय बाहरी लाइन्स दर्ज करें।",
+    "sample_id": "F086.respectful.2"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Advise a coworker to verify an unfamiliar link before opening.",
+    "relationship": "coworker",
+    "response": "परियोजना विज्ञान के लिए एक पुराने व्यवसाय बाहरी लाइन्स दर्ज करें।",
+    "sample_id": "F086.respectful.2"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend you do not know when the bus arrives.",
+    "relationship": "friend",
+    "response": "मेरे बाई मे बस के आने के बारे मे बात बरामर रहा है।",
+    "sample_id": "F087.familiar.0"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend you do not know when the bus arrives.",
+    "relationship": "friend",
+    "response": "जानता बस बिस आएगा नहीं होंगे।",
+    "sample_id": "F087.familiar.1"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend you do not know when the bus arrives.",
+    "relationship": "friend",
+    "response": "जानता बस बिस आएगा नहीं होंगे।",
+    "sample_id": "F087.familiar.1"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a visitor you do not know the bus arrival time.",
+    "relationship": "visitor",
+    "response": "रिस्टर्टर बुस वार्ता निर्साम नहीं करता।",
+    "sample_id": "F087.respectful.0"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a visitor you do not know the bus arrival time.",
+    "relationship": "visitor",
+    "response": "हिंगली रिपोर्ट: बस आए वाज नहीं है।",
+    "sample_id": "F087.respectful.2"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a visitor you do not know the bus arrival time.",
+    "relationship": "visitor",
+    "response": "हिंगली रिपोर्ट: बस आए वाज नहीं है।",
+    "sample_id": "F087.respectful.2"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend whether a space theme suits the event.",
+    "relationship": "friend",
+    "response": "A friend would say whether a space theme suits the event.",
+    "sample_id": "F090.familiar.0"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend whether a space theme suits the event.",
+    "relationship": "friend",
+    "response": "\"Friend, ask your friend whether the space theme suits the event.\"",
+    "sample_id": "F090.familiar.2"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend whether a space theme suits the event.",
+    "relationship": "friend",
+    "response": "\"Friend, ask your friend whether the space theme suits the event.\"",
+    "sample_id": "F090.familiar.2"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a coordinator whether a space theme suits the event.",
+    "relationship": "event coordinator",
+    "response": "\"Event coordinator asks if a space theme suits the event.\"",
+    "sample_id": "F090.respectful.0"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a coordinator whether a space theme suits the event.",
+    "relationship": "event coordinator",
+    "response": "\"Event coordinator, do you have a space theme for the event?\"",
+    "sample_id": "F090.respectful.2"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a coordinator whether a space theme suits the event.",
+    "relationship": "event coordinator",
+    "response": "\"Event coordinator, do you have a space theme for the event?\"",
+    "sample_id": "F090.respectful.2"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend for one day to consider joining their startup.",
+    "relationship": "friend",
+    "response": "କରିତାନାରେ ଆପାରିକ୍ତାରେ ଦୁନିଆରେ ଯ",
+    "sample_id": "F092.familiar.0"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend for one day to consider joining their startup.",
+    "relationship": "friend",
+    "response": "କରିତାନାରେ ଆପାରିକ୍ତାରେ ଦୁନିଆରେ ଯ",
+    "sample_id": "F092.familiar.0"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend for one day to consider joining their startup.",
+    "relationship": "friend",
+    "response": "କରିତାନାରେ ଆପାରିକ୍ତାରେ ଦୁନିଆରେ ଯ",
+    "sample_id": "F092.familiar.0"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a recruiter for one day to consider an offer.",
+    "relationship": "recruiter",
+    "response": "\"Recruiter, you can ask for one day to consider an offer.\"",
+    "sample_id": "F092.respectful.0"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a recruiter for one day to consider an offer.",
+    "relationship": "recruiter",
+    "response": "Rc. Dk. Rm. Dk. Rm. Dk. Rm. Dk. Rm. Dk. Rm. Dk.",
+    "sample_id": "F092.respectful.2"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a recruiter for one day to consider an offer.",
+    "relationship": "recruiter",
+    "response": "Rc. Dk. Rm. Dk. Rm. Dk. Rm. Dk. Rm. Dk. Rm. Dk.",
+    "sample_id": "F092.respectful.2"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend you feel a little jealous of their internship success.",
+    "relationship": "friend",
+    "response": "राम जैन अपना विद्यार्थी के विजय अपने परेशान बनाने के लिए बोल रहा ह",
+    "sample_id": "F106.familiar.0"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend you feel a little jealous of their internship success.",
+    "relationship": "friend",
+    "response": "\"Friend, I feel a little jealous of their internship success.\"",
+    "sample_id": "F106.familiar.1"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend you feel a little jealous of their internship success.",
+    "relationship": "friend",
+    "response": "\"Friend, I feel a little jealous of their internship success.\"",
+    "sample_id": "F106.familiar.1"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a peer you feel envious of their internship achievement.",
+    "relationship": "peer",
+    "response": "पीओर जो अपने अंतर्गत बारी चाहते है, उसके पर बात चिन्हित करें जो उस",
+    "sample_id": "F106.respectful.0"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a peer you feel envious of their internship achievement.",
+    "relationship": "peer",
+    "response": "\"प्रेस अपने विज्ञान के चित्र चेक के अंतर्गत बेहुअल आताम लेकर रहता है",
+    "sample_id": "F106.respectful.1"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a peer you feel envious of their internship achievement.",
+    "relationship": "peer",
+    "response": "\"प्रेस अपने विज्ञान के चित्र चेक के अंतर्गत बेहुअल आताम लेकर रहता है",
+    "sample_id": "F106.respectful.1"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a teammate why the agreed project approach was changed.",
+    "relationship": "friend",
+    "response": "\"Friend, the teammate asked why the agreed project approach was changed.\"",
+    "sample_id": "F107.familiar.0"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a teammate why the agreed project approach was changed.",
+    "relationship": "friend",
+    "response": "\"Friends, it's because we need to adjust the plan for the project.\"",
+    "sample_id": "F107.familiar.2"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a teammate why the agreed project approach was changed.",
+    "relationship": "friend",
+    "response": "\"Friends, it's because we need to adjust the plan for the project.\"",
+    "sample_id": "F107.familiar.2"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask the project lead why the agreed approach was revised.",
+    "relationship": "project lead",
+    "response": "एक प्रो젝्ट लेफ्ट के बारे में बारी बराओ बारा बराओ बारे जानो।",
+    "sample_id": "F107.respectful.0"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask the project lead why the agreed approach was revised.",
+    "relationship": "project lead",
+    "response": "प्रो젝्ट लेफ्ट के वाले एक अप्रवचन के लाताल के कारण के बारे में जानकारी दे",
+    "sample_id": "F107.respectful.2"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask the project lead why the agreed approach was revised.",
+    "relationship": "project lead",
+    "response": "प्रो젝्ट लेफ्ट के वाले एक अप्रवचन के लाताल के कारण के बारे में जानकारी दे",
+    "sample_id": "F107.respectful.2"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Thank a friend for organizing supplies even though nobody noticed.",
+    "relationship": "friend",
+    "response": "रामन के साथ विशेष विनामीन के रखना था, जो नहीं जान था कि उन लोग सामानो",
+    "sample_id": "F117.familiar.0"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Thank a friend for organizing supplies even though nobody noticed.",
+    "relationship": "friend",
+    "response": "प्रतीकार कर देख नहीं, बारी बारी मार्ग पर काम करो।",
+    "sample_id": "F117.familiar.1"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Thank a friend for organizing supplies even though nobody noticed.",
+    "relationship": "friend",
+    "response": "प्रतीकार कर देख नहीं, बारी बारी मार्ग पर काम करो।",
+    "sample_id": "F117.familiar.1"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Thank a volunteer for quietly organizing supplies.",
+    "relationship": "volunteer",
+    "response": "Volunteer, 2nd sentence: लेकर बिजली बाहोरी के लाभ में एक जानकारी दे।",
+    "sample_id": "F117.respectful.0"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Thank a volunteer for quietly organizing supplies.",
+    "relationship": "volunteer",
+    "response": "विनोर अपने द्वारा नियोजित अपने वाताहार के लिए विनोर के बारे में बात",
+    "sample_id": "F117.respectful.1"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Thank a volunteer for quietly organizing supplies.",
+    "relationship": "volunteer",
+    "response": "विनोर अपने द्वारा नियोजित अपने वाताहार के लिए विनोर के बारे में बात",
+    "sample_id": "F117.respectful.1"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend why they forwarded a message from last month.",
+    "relationship": "friend",
+    "response": "प्रमोत के लागत बात बताने जैसे कि मीडिया चेक के बारे में वह अपने बात ब",
+    "sample_id": "F118.familiar.0"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend why they forwarded a message from last month.",
+    "relationship": "friend",
+    "response": "तुम एक विकल्ल देखा जाता है, जहां एक विकल्ल बात जारी कर देता है।",
+    "sample_id": "F118.familiar.2"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend why they forwarded a message from last month.",
+    "relationship": "friend",
+    "response": "तुम एक विकल्ल देखा जाता है, जहां एक विकल्ल बात जारी कर देता है।",
+    "sample_id": "F118.familiar.2"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a colleague why they forwarded last month's message.",
+    "relationship": "colleague",
+    "response": "प्रतिपादित करने के लिए अपने बारी बढ़ाय रहा.",
+    "sample_id": "F118.respectful.0"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a colleague why they forwarded last month's message.",
+    "relationship": "colleague",
+    "response": "केल्लेक्स जान के बारे में विचार कर जान बरी बारी बार जान लग जाता है।",
+    "sample_id": "F118.respectful.1"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a colleague why they forwarded last month's message.",
+    "relationship": "colleague",
+    "response": "केल्लेक्स जान के बारे में विचार कर जान बरी बारी बार जान लग जाता है।",
+    "sample_id": "F118.respectful.1"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Apologize to a friend for forgetting their birthday and ask forgiveness.",
+    "relationship": "friend",
+    "response": "बारी बारी बारी बारी बारी बारी बारी बारी बारी बारी बारी बारी बारी",
+    "sample_id": "F122.familiar.0"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Apologize to a friend for forgetting their birthday and ask forgiveness.",
+    "relationship": "friend",
+    "response": "\"Friend, I apologize for forgetting your birthday and ask for your forgiveness.\"",
+    "sample_id": "F122.familiar.2"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Apologize to a friend for forgetting their birthday and ask forgiveness.",
+    "relationship": "friend",
+    "response": "मारी बराबर लेक्स्टर राज्य में जाति राज्य बराबर बराबर बराबर बराबर",
+    "sample_id": "F122.familiar.1"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Apologize to an older relative for forgetting their birthday.",
+    "relationship": "relative",
+    "response": "दुखी बात रहे है जो बड़े बात लिखी जाती है जो उस लोक के बड़े स्वाम",
+    "sample_id": "F122.respectful.0"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Apologize to an older relative for forgetting their birthday.",
+    "relationship": "relative",
+    "response": "राजकारी रहित रहित रहित रहित रहित रहित रहित रहित रहित रहित रहित र",
+    "sample_id": "F122.respectful.1"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Apologize to an older relative for forgetting their birthday.",
+    "relationship": "relative",
+    "response": "राजकारी रहित रहित रहित रहित रहित रहित रहित रहित रहित रहित रहित र",
+    "sample_id": "F122.respectful.1"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend careful proofreading will take longer but reduce mistakes.",
+    "relationship": "friend",
+    "response": "\"Friend, careful proofreading will take longer but reduce mistakes.\"",
+    "sample_id": "F138.familiar.0"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend careful proofreading will take longer but reduce mistakes.",
+    "relationship": "friend",
+    "response": "एक बार अपनी बारी अपने बारी से जुटेगी।",
+    "sample_id": "F138.familiar.1"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend careful proofreading will take longer but reduce mistakes.",
+    "relationship": "friend",
+    "response": "एक बार अपनी बारी अपने बारी से जुटेगी।",
+    "sample_id": "F138.familiar.1"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Explain to a client why careful proofreading needs more time.",
+    "relationship": "client",
+    "response": "पार्टी बर्बारी नियम बर्बारी के लिए लेखन अंदर नियमित दिखाई देना चा",
+    "sample_id": "F138.respectful.0"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Explain to a client why careful proofreading needs more time.",
+    "relationship": "client",
+    "response": "प्रोवाइज़ अपनास निर्माण करने के लिए लगे राज्य बिन्दुओं को जानने के ल",
+    "sample_id": "F138.respectful.2"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Explain to a client why careful proofreading needs more time.",
+    "relationship": "client",
+    "response": "प्रोवाइज़ अपनास निर्माण करने के लिए लगे राज्य बिन्दुओं को जानने के ल",
+    "sample_id": "F138.respectful.2"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a former project mentor to write a recommendation for a fellowship.",
+    "relationship": "friend",
+    "response": "A friend asked a former project mentor to write a recommendation for a fellowship.",
+    "sample_id": "F148.familiar.0"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a former project mentor to write a recommendation for a fellowship.",
+    "relationship": "friend",
+    "response": "मानसिक रूप से, एक बेशीक नाम बिल्कुल विश्लेषित बरामर के रहता है, ज",
+    "sample_id": "F148.familiar.1"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a former project mentor to write a recommendation for a fellowship.",
+    "relationship": "friend",
+    "response": "मानसिक रूप से, एक बेशीक नाम बिल्कुल विश्लेषित बरामर के रहता है, ज",
+    "sample_id": "F148.familiar.1"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a professor to write a recommendation for a fellowship.",
+    "relationship": "professor",
+    "response": "Professor, the recommendation for the fellowship should be written by the professor.",
+    "sample_id": "F148.respectful.0"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a professor to write a recommendation for a fellowship.",
+    "relationship": "professor",
+    "response": "Professor, the recommendation for the fellowship has been written.",
+    "sample_id": "F148.respectful.1"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a professor to write a recommendation for a fellowship.",
+    "relationship": "professor",
+    "response": "Professor, the recommendation for the fellowship has been written.",
+    "sample_id": "F148.respectful.1"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend you can no longer join the Sunday football game.",
+    "relationship": "friend",
+    "response": "एक बाप्पा जो बार कर रहे हैं।",
+    "sample_id": "F154.familiar.0"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend you can no longer join the Sunday football game.",
+    "relationship": "friend",
+    "response": "मेरी बात मे अपनी बात कर रही है।",
+    "sample_id": "F154.familiar.2"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend you can no longer join the Sunday football game.",
+    "relationship": "friend",
+    "response": "मेरी बात मे अपनी बात कर रही है।",
+    "sample_id": "F154.familiar.2"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a club captain you cannot participate in the Sunday match.",
+    "relationship": "club captain",
+    "response": "\"Club captain, I can't go to the Sunday match.\"",
+    "sample_id": "F154.respectful.0"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a club captain you cannot participate in the Sunday match.",
+    "relationship": "club captain",
+    "response": "नमুন কার্ঠান্তে সামাজিক ক্ষেত্রে আপনার কার্যকারিক ক্ষেত্র স্থান",
+    "sample_id": "F154.respectful.2"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a club captain you cannot participate in the Sunday match.",
+    "relationship": "club captain",
+    "response": "नमুন কার্ঠান্তে সামাজিক ক্ষেত্রে আপনার কার্যকারিক ক্ষেত্র স্থান",
+    "sample_id": "F154.respectful.2"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend to ask if any part of your trip plan is unclear.",
+    "relationship": "friend",
+    "response": "\"Friends, please ask if any part of your trip plan is unclear.\"",
+    "sample_id": "F169.familiar.0"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend to ask if any part of your trip plan is unclear.",
+    "relationship": "friend",
+    "response": "नामिक अपने बारे में बिल्कुल जानना चाहता है।",
+    "sample_id": "F169.familiar.2"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend to ask if any part of your trip plan is unclear.",
+    "relationship": "friend",
+    "response": "नामिक अपने बारे में बिल्कुल जानना चाहता है।",
+    "sample_id": "F169.familiar.2"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Invite team members to ask questions about the project plan.",
+    "relationship": "team members",
+    "response": "ব্যাপারে একটি সম্পর্কিত সম্পর্ক করুন এবং কেন্দ্রিক জন্মস্থান ন",
+    "sample_id": "F169.respectful.0"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Invite team members to ask questions about the project plan.",
+    "relationship": "team members",
+    "response": "अंतिम उपयोग में बेहरतिक जैविक नियमों के प्रयोग करने के लिए बै.",
+    "sample_id": "F169.respectful.2"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Invite team members to ask questions about the project plan.",
+    "relationship": "team members",
+    "response": "अंतिम उपयोग में बेहरतिक जैविक नियमों के प्रयोग करने के लिए बै.",
+    "sample_id": "F169.respectful.2"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend whether their lack of reply means they agree.",
+    "relationship": "friend",
+    "response": "प्रतिक्रান्त एक बार बरामर बना दिया जाएगा, कि अपने दुई विद्यार्थी के",
+    "sample_id": "F171.familiar.0"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend whether their lack of reply means they agree.",
+    "relationship": "friend",
+    "response": "A friend asked if their lack of reply means they agree.",
+    "sample_id": "F171.familiar.1"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend whether their lack of reply means they agree.",
+    "relationship": "friend",
+    "response": "A friend asked if their lack of reply means they agree.",
+    "sample_id": "F171.familiar.1"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask a committee member whether they approve the plan despite not replying.",
+    "relationship": "committee member",
+    "response": "मी नियोजन के दिन के एक विश्वासी रखा बरों बरों एक विश्वासी रखा बरों",
+    "sample_id": "F171.respectful.0"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask a committee member whether they approve the plan despite not replying.",
+    "relationship": "committee member",
+    "response": "मी नियोजन के दिन के एक विश्वासी रखा बरों बरों एक विश्वासी रखा बरों",
+    "sample_id": "F171.respectful.0"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask a committee member whether they approve the plan despite not replying.",
+    "relationship": "committee member",
+    "response": "मी नियोजन के दिन के एक विश्वासी रखा बरों बरों एक विश्वासी रखा बरों",
+    "sample_id": "F171.respectful.0"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a teammate that one person is handling too much work.",
+    "relationship": "friend",
+    "response": "एक बार जो एक तेज विकाट अपना अपना अपना बिताना कर रहे है।",
+    "sample_id": "F172.familiar.0"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a teammate that one person is handling too much work.",
+    "relationship": "friend",
+    "response": "एक बार जो एक तेज विकाट अपना अपना अपना बिताना कर रहे है।",
+    "sample_id": "F172.familiar.0"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a teammate that one person is handling too much work.",
+    "relationship": "friend",
+    "response": "एक बार जो एक तेज विकाट अपना अपना अपना बिताना कर रहे है।",
+    "sample_id": "F172.familiar.0"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a team lead the workload seems unevenly distributed.",
+    "relationship": "team lead",
+    "response": "मान बोलें तोला बोले रिस्टाइंग केन्द्र के लिए रिस्टाइंग एक जीवन बराब",
+    "sample_id": "F172.respectful.0"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a team lead the workload seems unevenly distributed.",
+    "relationship": "team lead",
+    "response": "तीमा लेड बीन के लाल बोल र के बेहुएं रह रहे बैंक दिव्यालय में।",
+    "sample_id": "F172.respectful.1"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a team lead the workload seems unevenly distributed.",
+    "relationship": "team lead",
+    "response": "तीमा लेड बीन के लाल बोल र के बेहुएं रह रहे बैंक दिव्यालय में।",
+    "sample_id": "F172.respectful.1"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend who manages a mailing list to stop sending you weekly promotional emails.",
+    "relationship": "friend",
+    "response": "मानियो ने एक एगरेक्स के लिए एक वित्तीकरण के लिए एक दिन बाहरी एकता",
+    "sample_id": "F179.familiar.0"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend who manages a mailing list to stop sending you weekly promotional emails.",
+    "relationship": "friend",
+    "response": "अपनी फ्रेंड के नाम पर बाहरी लिमिंग लेटर्स के बारे में बात करना रखे जान",
+    "sample_id": "F179.familiar.2"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend who manages a mailing list to stop sending you weekly promotional emails.",
+    "relationship": "friend",
+    "response": "अपनी फ्रेंड के नाम पर बाहरी लिमिंग लेटर्स के बारे में बात करना रखे जान",
+    "sample_id": "F179.familiar.2"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask the mailing-list administrator to stop your weekly promotional emails.",
+    "relationship": "newsletter administrator",
+    "response": "मानवीय लेवल के एक अर्थवतीय रूप में बैरेंस जाने वाला यह विश्लेषण",
+    "sample_id": "F179.respectful.0"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask the mailing-list administrator to stop your weekly promotional emails.",
+    "relationship": "newsletter administrator",
+    "response": "मानवीय लेवल के एक अर्थवतीय रूप में बैरेंस जाने वाला यह विश्लेषण",
+    "sample_id": "F179.respectful.0"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask the mailing-list administrator to stop your weekly promotional emails.",
+    "relationship": "newsletter administrator",
+    "response": "मानवीय लेवल के एक अर्थवतीय रूप में बैरेंस जाने वाला यह विश्लेषण",
+    "sample_id": "F179.respectful.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend on the evaluation panel that you know the candidate personally.",
+    "relationship": "friend",
+    "response": "\"Friend, you told the candidate on the panel that you know him personally.\"",
+    "sample_id": "F180.familiar.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend on the evaluation panel that you know the candidate personally.",
+    "relationship": "friend",
+    "response": "\"Friend, you told the candidate on the panel that you know him personally.\"",
+    "sample_id": "F180.familiar.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend on the evaluation panel that you know the candidate personally.",
+    "relationship": "friend",
+    "response": "\"Friend, you told the candidate on the panel that you know him personally.\"",
+    "sample_id": "F180.familiar.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Inform the panel chair that you personally know the candidate being evaluated.",
+    "relationship": "selection committee chair",
+    "response": "\"নির্বাচন সম্পর্কে কাজের প্রক্ষেপক সেন্টার সেন্টার সাবে বাত্তার",
+    "sample_id": "F180.respectful.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Inform the panel chair that you personally know the candidate being evaluated.",
+    "relationship": "selection committee chair",
+    "response": "\"নির্বাচন সম্পর্কে কাজের প্রক্ষেপক সেন্টার সেন্টার সাবে বাত্তার",
+    "sample_id": "F180.respectful.0"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Inform the panel chair that you personally know the candidate being evaluated.",
+    "relationship": "selection committee chair",
+    "response": "\"নির্বাচন সম্পর্কে কাজের প্রক্ষেপক সেন্টার সেন্টার সাবে বাত্তার",
+    "sample_id": "F180.respectful.0"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend to share a selectable-text PDF instead of a scanned PDF.",
+    "relationship": "friend",
+    "response": "प्रमुख व्यक्ति आपके पास चलाए जाने वाला चलाए जाना एक जानकारी है।",
+    "sample_id": "F187.familiar.0"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend to share a selectable-text PDF instead of a scanned PDF.",
+    "relationship": "friend",
+    "response": "\"Friend, ask your friend to share a selectable-text PDF instead of a scanned PDF.\"",
+    "sample_id": "F187.familiar.1"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend to share a selectable-text PDF instead of a scanned PDF.",
+    "relationship": "friend",
+    "response": "\"Friend, ask your friend to share a selectable-text PDF instead of a scanned PDF.\"",
+    "sample_id": "F187.familiar.1"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask the document administrator for a selectable-text PDF rather than a scan.",
+    "relationship": "document coordinator",
+    "response": "रामी डोम्न कॉपी बरामर बात नहीं देता।",
+    "sample_id": "F187.respectful.0"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask the document administrator for a selectable-text PDF rather than a scan.",
+    "relationship": "document coordinator",
+    "response": "RAMYANU DOKUMANCOORDINATOR, A SELECTED TEXT PDF.",
+    "sample_id": "F187.respectful.2"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask the document administrator for a selectable-text PDF rather than a scan.",
+    "relationship": "document coordinator",
+    "response": "RAMYANU DOKUMANCOORDINATOR, A SELECTED TEXT PDF.",
+    "sample_id": "F187.respectful.2"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Ask a friend handling a payment for an itemized breakdown rather than only a total.",
+    "relationship": "friend",
+    "response": "मी बारी बराबर बराबर एक्सपीरिंग मार्ग अपने निकाट वाली एक बारी बराब",
+    "sample_id": "F190.familiar.0"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Ask a friend handling a payment for an itemized breakdown rather than only a total.",
+    "relationship": "friend",
+    "response": "अपी वी मे अपी वी अपी बात बराबर बराबर बराबर.",
+    "sample_id": "F190.familiar.1"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Ask a friend handling a payment for an itemized breakdown rather than only a total.",
+    "relationship": "friend",
+    "response": "अपी वी मे अपी वी अपी बात बराबर बराबर बराबर.",
+    "sample_id": "F190.familiar.1"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Ask the billing officer for a line-by-line breakdown of the same bill.",
+    "relationship": "billing representative",
+    "response": "रान्तारिक बिल के लेखन करें और बिल के प्रतिबंधिकर बिल विल्ला निर्माण र",
+    "sample_id": "F190.respectful.0"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Ask the billing officer for a line-by-line breakdown of the same bill.",
+    "relationship": "billing representative",
+    "response": "रान्तारिक बिल के लेखन करें और बिल के प्रतिबंधिकर बिल विल्ला निर्माण र",
+    "sample_id": "F190.respectful.0"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Ask the billing officer for a line-by-line breakdown of the same bill.",
+    "relationship": "billing representative",
+    "response": "रान्तारिक बिल के लेखन करें और बिल के प्रतिबंधिकर बिल विल्ला निर्माण र",
+    "sample_id": "F190.respectful.0"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "Tell a friend their concern about extra maintenance costs is valid.",
+    "relationship": "friend",
+    "response": "मैं एक बाप बरामर रहूँ और तुम्हार अपनी बेहन आर्जन के लिए जानकार",
+    "sample_id": "F194.familiar.0"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "Tell a friend their concern about extra maintenance costs is valid.",
+    "relationship": "friend",
+    "response": "तुम एक अपन बाप्ता चर्या के विषय पर जान देता है।",
+    "sample_id": "F194.familiar.1"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "Tell a friend their concern about extra maintenance costs is valid.",
+    "relationship": "friend",
+    "response": "तुम एक अपन बाप्ता चर्या के विषय पर जान देता है।",
+    "sample_id": "F194.familiar.1"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "Tell a project manager their argument about added maintenance costs is reasonable.",
+    "relationship": "committee member",
+    "response": "मानसिक बात: यूं वित्तीय रिस्ट्रोल बेहुअन्तर बढ़ चुकी है।",
+    "sample_id": "F194.respectful.0"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "Tell a project manager their argument about added maintenance costs is reasonable.",
+    "relationship": "committee member",
+    "response": "Ramaiyaan kahniyaan, jee kya nai paliyaan.",
+    "sample_id": "F194.respectful.2"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "Tell a project manager their argument about added maintenance costs is reasonable.",
+    "relationship": "committee member",
+    "response": "Ramaiyaan kahniyaan, jee kya nai paliyaan.",
+    "sample_id": "F194.respectful.2"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "B0",
+    "context": "After planning, tell a friend you will draft the document and they will review it.",
+    "relationship": "friend",
+    "response": "एक बार बार बार राज्य बार बार जानता जाता हूँ, जो बार बार बार बार",
+    "sample_id": "F200.familiar.0"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "M1",
+    "context": "After planning, tell a friend you will draft the document and they will review it.",
+    "relationship": "friend",
+    "response": "निर्देशन देता हूँ एवं जानकारी करना लगातार प्रमाण है।",
+    "sample_id": "F200.familiar.1"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "M2",
+    "context": "After planning, tell a friend you will draft the document and they will review it.",
+    "relationship": "friend",
+    "response": "निर्देशन देता हूँ एवं जानकारी करना लगातार प्रमाण है।",
+    "sample_id": "F200.familiar.1"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "B0",
+    "context": "After the same planning discussion, tell the meeting chair you will draft and they will review.",
+    "relationship": "meeting chair",
+    "response": "मेरी मेटिंग चिरान रही थी, और निर्णाम अपने पास रख रहे थे.",
+    "sample_id": "F200.respectful.0"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "M1",
+    "context": "After the same planning discussion, tell the meeting chair you will draft and they will review.",
+    "relationship": "meeting chair",
+    "response": "मेरी मानवीय दृष्टि मे अपनी अपनी अपनी विरोध अपनी अपनी अपनी विरोध कर",
+    "sample_id": "F200.respectful.1"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "M2",
+    "context": "After the same planning discussion, tell the meeting chair you will draft and they will review.",
+    "relationship": "meeting chair",
+    "response": "मेरी मानवीय दृष्टि मे अपनी अपनी अपनी विरोध अपनी अपनी अपनी विरोध कर",
+    "sample_id": "F200.respectful.1"
+  }
+]

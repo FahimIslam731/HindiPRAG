@@ -1,0 +1,1223 @@
+{
+  "ranking": {
+    "models": {
+      "B2": {
+        "jra": {
+          "correct": 15,
+          "eligible": 21,
+          "excluded": 29,
+          "accuracy": 0.7142857142857143,
+          "ci95": [
+            0.5238095238095238,
+            0.9047619047619048
+          ]
+        },
+        "sc": {
+          "correct": 9,
+          "eligible": 13,
+          "excluded": 37,
+          "accuracy": 0.6923076923076923,
+          "ci95": [
+            0.46153846153846156,
+            0.9230769230769231
+          ]
+        },
+        "jra_on_sc_population": {
+          "eligible": 13,
+          "accuracy": 0.6923076923076923
+        },
+        "all_strict_preferences": {
+          "correct": 108,
+          "eligible": 129,
+          "score_ties": 0,
+          "accuracy": 0.8372093023255814
+        },
+        "familiar_strict_preferences": {
+          "correct": 73,
+          "eligible": 77,
+          "score_ties": 0,
+          "accuracy": 0.948051948051948
+        },
+        "respectful_strict_preferences": {
+          "correct": 35,
+          "eligible": 52,
+          "score_ties": 0,
+          "accuracy": 0.6730769230769231
+        }
+      },
+      "M1": {
+        "jra": {
+          "correct": 16,
+          "eligible": 21,
+          "excluded": 29,
+          "accuracy": 0.7619047619047619,
+          "ci95": [
+            0.5714285714285714,
+            0.9047619047619048
+          ]
+        },
+        "sc": {
+          "correct": 9,
+          "eligible": 13,
+          "excluded": 37,
+          "accuracy": 0.6923076923076923,
+          "ci95": [
+            0.46153846153846156,
+            0.9230769230769231
+          ]
+        },
+        "jra_on_sc_population": {
+          "eligible": 13,
+          "accuracy": 0.7692307692307693
+        },
+        "all_strict_preferences": {
+          "correct": 113,
+          "eligible": 129,
+          "score_ties": 0,
+          "accuracy": 0.875968992248062
+        },
+        "familiar_strict_preferences": {
+          "correct": 74,
+          "eligible": 77,
+          "score_ties": 0,
+          "accuracy": 0.961038961038961
+        },
+        "respectful_strict_preferences": {
+          "correct": 39,
+          "eligible": 52,
+          "score_ties": 0,
+          "accuracy": 0.75
+        }
+      },
+      "M2": {
+        "jra": {
+          "correct": 16,
+          "eligible": 21,
+          "excluded": 29,
+          "accuracy": 0.7619047619047619,
+          "ci95": [
+            0.5714285714285714,
+            0.9047619047619048
+          ]
+        },
+        "sc": {
+          "correct": 9,
+          "eligible": 13,
+          "excluded": 37,
+          "accuracy": 0.6923076923076923,
+          "ci95": [
+            0.46153846153846156,
+            0.9230769230769231
+          ]
+        },
+        "jra_on_sc_population": {
+          "eligible": 13,
+          "accuracy": 0.7692307692307693
+        },
+        "all_strict_preferences": {
+          "correct": 113,
+          "eligible": 129,
+          "score_ties": 0,
+          "accuracy": 0.875968992248062
+        },
+        "familiar_strict_preferences": {
+          "correct": 74,
+          "eligible": 77,
+          "score_ties": 0,
+          "accuracy": 0.961038961038961
+        },
+        "respectful_strict_preferences": {
+          "correct": 39,
+          "eligible": 52,
+          "score_ties": 0,
+          "accuracy": 0.75
+        }
+      },
+      "B1": {
+        "jra": {
+          "correct": 18,
+          "eligible": 21,
+          "excluded": 29,
+          "accuracy": 0.8571428571428571,
+          "ci95": [
+            0.7142857142857143,
+            1.0
+          ]
+        },
+        "sc": {
+          "correct": 12,
+          "eligible": 13,
+          "excluded": 37,
+          "accuracy": 0.9230769230769231,
+          "ci95": [
+            0.7692307692307693,
+            1.0
+          ]
+        },
+        "jra_on_sc_population": {
+          "eligible": 13,
+          "accuracy": 0.9230769230769231
+        },
+        "all_strict_preferences": {
+          "correct": 101,
+          "eligible": 129,
+          "score_ties": 24,
+          "accuracy": 0.7829457364341085
+        },
+        "familiar_strict_preferences": {
+          "correct": 63,
+          "eligible": 77,
+          "score_ties": 14,
+          "accuracy": 0.8181818181818182
+        },
+        "respectful_strict_preferences": {
+          "correct": 38,
+          "eligible": 52,
+          "score_ties": 10,
+          "accuracy": 0.7307692307692307
+        }
+      }
+    },
+    "primary_comparison": "M2 minus M1 on SC",
+    "paired": {
+      "jra": {
+        "eligible": 21,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "M2_only_correct": 0,
+        "M1_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      },
+      "sc": {
+        "eligible": 13,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "M2_only_correct": 0,
+        "M1_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    "bootstrap_unit": "scenario family",
+    "seed": 731,
+    "bootstrap_samples": 10000,
+    "eligibility": {
+      "jra": {
+        "included_family_ids": [
+          "F026",
+          "F034",
+          "F036",
+          "F037",
+          "F042",
+          "F052",
+          "F068",
+          "F071",
+          "F072",
+          "F079",
+          "F092",
+          "F094",
+          "F102",
+          "F122",
+          "F148",
+          "F171",
+          "F172",
+          "F177",
+          "F179",
+          "F181",
+          "F200"
+        ],
+        "excluded_families": [
+          {
+            "family_id": "F043",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F047",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F051",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F058",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F062",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F063",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F067",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F074",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F086",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F087",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F090",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F099",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F105",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F106",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F107",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F115",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F117",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F118",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F138",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F146",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F154",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F167",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F169",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F173",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F178",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F180",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F187",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F190",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          },
+          {
+            "family_id": "F194",
+            "reasons": [
+              "judge_originals_not_strict_reversal"
+            ]
+          }
+        ]
+      },
+      "sc": {
+        "included_family_ids": [
+          "F034",
+          "F036",
+          "F037",
+          "F042",
+          "F052",
+          "F068",
+          "F071",
+          "F092",
+          "F102",
+          "F177",
+          "F179",
+          "F181",
+          "F200"
+        ],
+        "excluded_families": [
+          {
+            "family_id": "F026",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F043",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F047",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F051",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F058",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F062",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F063",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F067",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F072",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F074",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F079",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F086",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F087",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F090",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F094",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F099",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F105",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F106",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F107",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F115",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F117",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F118",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F122",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F138",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F146",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F148",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F154",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F167",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F169",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F171",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F172",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F173",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F178",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F180",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F187",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F190",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          },
+          {
+            "family_id": "F194",
+            "reasons": [
+              "judge_four_contexts_not_strict_consistent_reversal"
+            ]
+          }
+        ]
+      }
+    },
+    "release_manifest_sha256": "386d08572dac84bedf772e0b4239477cf6b93da6d2b3ebc7ded5b28466b3eeab",
+    "dataset_version": "automated-judge-v1",
+    "supervision": "model_judged",
+    "software": {
+      "python": "3.9.13",
+      "numpy": "1.21.5",
+      "scipy": "1.9.1",
+      "scikit_learn": "1.0.2"
+    },
+    "source_sha256": {
+      "hindiprag/__init__.py": "462c092ae6f04472ce36dc51989916c1af14c0b93f26f25bf271149d890bdb90",
+      "hindiprag/__main__.py": "57443f92049dddbe72883a587696d0bfdca42933e54d7d097df61e2cf89c5179",
+      "hindiprag/acceptability.py": "0955ca0f85600105c8ddaee674de292989e7b758b31a872836947c13ad293df2",
+      "hindiprag/data.py": "5321bbd71ecdbc69dd4a892823c49f005b2b00b6e7bb0d7909f29e51de6bb5de",
+      "hindiprag/experiment.py": "2a2f311094a43034fa1a9f262ef4195632788276f760818bb06d81ba74d510cd",
+      "hindiprag/exploratory.py": "7a4da19a0c8c6548e367b311d29b86f4f93809afdd3b995f177d1130633ffb46",
+      "hindiprag/features.py": "88178d1600a17e54483f7c8409f56685d418c6af3bc31843ac6cfcdf5194989c",
+      "hindiprag/generation.py": "fab40520ad4933db7c198c7025ba8f38030b3ee2bd1a5aab79cf8a4a48cea68e",
+      "hindiprag/judge.py": "3674c409c18e88a31b430188eb560441fbf6f18f73e9a5499d9adcb8639238a0",
+      "hindiprag/local_generation.py": "36a287c06a89279e9e8ebb5268e03f2ab3e8c1d89fe67fb5df4fe1a0f59b39e5",
+      "hindiprag/metrics.py": "b3d1e483a6d967dbb1b0f9c24d882a87e8f1094e6bdb54d5bd8780a1d14ae70c",
+      "hindiprag/model.py": "d7eaed14a7832c80bdc1f7961715f30eefb0e1f34a86d2b43158dd5dbdc87fb0",
+      "hindiprag/model_judged.py": "41912c44f513c925829ec13d84259b9c9ea657ee6b95f18a6443b5da87374069",
+      "hindiprag/pilot.py": "953d37bb33772366a963a00e0daaf25b3af9c083a41cd5f1d07aea4c0fa11a7e",
+      "hindiprag/ratings.py": "bd28bff3f8466755a56149e8b46a7b71bd46b9425b9e945ccd0ed8685a4be0d1",
+      "hindiprag/weak.py": "f6eb87ea7b659e83316892d74db6d195ffb2b4542af7a56ba9261009a86be6ed"
+    },
+    "run_manifest_sha256": "d4902716e70f9bc95f553f8ca55742c6cb27677ad446c08be5b7dd5ef65b1bec",
+    "limitations": [
+      "Agreement with an automated judge, not human ground truth; the same judge supplies training and evaluation targets.",
+      "JRA and SC may use different eligible populations; JRA on the SC population is reported separately.",
+      "Small test sets have limited power; confidence intervals do not resolve annotation or dataset bias.",
+      "Only M2-versus-M1 SC is the primary significance test; JRA is a secondary tradeoff check."
+    ]
+  },
+  "eligibility": {
+    "train": {
+      "jra": 60,
+      "sc": 47
+    },
+    "validation": {
+      "jra": 13,
+      "sc": 10
+    },
+    "test": {
+      "jra": 21,
+      "sc": 13
+    }
+  },
+  "outcome_counts": {
+    "train": {
+      "left": 200,
+      "right": 137,
+      "tie": 142,
+      "unclear": 1
+    },
+    "validation": {
+      "left": 55,
+      "tie": 39,
+      "right": 26
+    },
+    "test": {
+      "left": 80,
+      "tie": 69,
+      "right": 49,
+      "unclear": 2
+    }
+  },
+  "selection": {
+    "criterion": [
+      "SC",
+      "JRA",
+      "strict context accuracy",
+      "first grid entry"
+    ],
+    "exploratory_fallback_used": false,
+    "selected": {
+      "B2": {
+        "model": "B2",
+        "parameters": {
+          "rho": 0.001,
+          "lambda_rev": 0.0,
+          "mu_inv": 0.0,
+          "margin": 1.0
+        },
+        "validation": {
+          "jra": {
+            "correct": 7,
+            "eligible": 13,
+            "excluded": 17,
+            "accuracy": 0.5384615384615384
+          },
+          "sc": {
+            "correct": 7,
+            "eligible": 10,
+            "excluded": 20,
+            "accuracy": 0.7
+          },
+          "jra_on_sc_population": {
+            "eligible": 10,
+            "accuracy": 0.7
+          },
+          "all_strict_preferences": {
+            "correct": 70,
+            "eligible": 81,
+            "score_ties": 0,
+            "accuracy": 0.8641975308641975
+          },
+          "familiar_strict_preferences": {
+            "correct": 50,
+            "eligible": 52,
+            "score_ties": 0,
+            "accuracy": 0.9615384615384616
+          },
+          "respectful_strict_preferences": {
+            "correct": 20,
+            "eligible": 29,
+            "score_ties": 0,
+            "accuracy": 0.6896551724137931
+          }
+        },
+        "optimization": {
+          "loss": 0.4438425933513525,
+          "iterations": 10,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+        }
+      },
+      "M1": {
+        "model": "M1",
+        "parameters": {
+          "rho": 0.001,
+          "lambda_rev": 1.0,
+          "mu_inv": 0.0,
+          "margin": 1.0
+        },
+        "validation": {
+          "jra": {
+            "correct": 11,
+            "eligible": 13,
+            "excluded": 17,
+            "accuracy": 0.8461538461538461
+          },
+          "sc": {
+            "correct": 9,
+            "eligible": 10,
+            "excluded": 20,
+            "accuracy": 0.9
+          },
+          "jra_on_sc_population": {
+            "eligible": 10,
+            "accuracy": 0.9
+          },
+          "all_strict_preferences": {
+            "correct": 74,
+            "eligible": 81,
+            "score_ties": 0,
+            "accuracy": 0.9135802469135802
+          },
+          "familiar_strict_preferences": {
+            "correct": 48,
+            "eligible": 52,
+            "score_ties": 0,
+            "accuracy": 0.9230769230769231
+          },
+          "respectful_strict_preferences": {
+            "correct": 26,
+            "eligible": 29,
+            "score_ties": 0,
+            "accuracy": 0.896551724137931
+          }
+        },
+        "optimization": {
+          "loss": 0.977150010789537,
+          "iterations": 14,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+        }
+      },
+      "M2": {
+        "model": "M2",
+        "parameters": {
+          "rho": 0.001,
+          "lambda_rev": 1.0,
+          "mu_inv": 0.1,
+          "margin": 1.0
+        },
+        "validation": {
+          "jra": {
+            "correct": 11,
+            "eligible": 13,
+            "excluded": 17,
+            "accuracy": 0.8461538461538461
+          },
+          "sc": {
+            "correct": 9,
+            "eligible": 10,
+            "excluded": 20,
+            "accuracy": 0.9
+          },
+          "jra_on_sc_population": {
+            "eligible": 10,
+            "accuracy": 0.9
+          },
+          "all_strict_preferences": {
+            "correct": 74,
+            "eligible": 81,
+            "score_ties": 0,
+            "accuracy": 0.9135802469135802
+          },
+          "familiar_strict_preferences": {
+            "correct": 48,
+            "eligible": 52,
+            "score_ties": 0,
+            "accuracy": 0.9230769230769231
+          },
+          "respectful_strict_preferences": {
+            "correct": 26,
+            "eligible": 29,
+            "score_ties": 0,
+            "accuracy": 0.896551724137931
+          }
+        },
+        "optimization": {
+          "loss": 0.9859141674263444,
+          "iterations": 15,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+        }
+      }
+    },
+    "B1_validation": {
+      "jra": {
+        "correct": 9,
+        "eligible": 13,
+        "excluded": 17,
+        "accuracy": 0.6923076923076923
+      },
+      "sc": {
+        "correct": 7,
+        "eligible": 10,
+        "excluded": 20,
+        "accuracy": 0.7
+      },
+      "jra_on_sc_population": {
+        "eligible": 10,
+        "accuracy": 0.7
+      },
+      "all_strict_preferences": {
+        "correct": 52,
+        "eligible": 81,
+        "score_ties": 26,
+        "accuracy": 0.6419753086419753
+      },
+      "familiar_strict_preferences": {
+        "correct": 34,
+        "eligible": 52,
+        "score_ties": 18,
+        "accuracy": 0.6538461538461539
+      },
+      "respectful_strict_preferences": {
+        "correct": 18,
+        "eligible": 29,
+        "score_ties": 8,
+        "accuracy": 0.6206896551724138
+      }
+    }
+  },
+  "generation": {
+    "manifest": {
+      "status": "GENERATED",
+      "config_sha256": "60e441f660d608265b0d4a03c286eca36a3dd55c14c6eec62f5792259f3d4994",
+      "files_sha256": {
+        "F034.familiar.0.json": "50fb287ea1b5015b369c682413aa903ead77fb5ac772c3a3265a8235dd3aedef",
+        "F034.familiar.1.json": "5aca30aed223abfcc6e02555df9f970a15029178225aadd0443cc29c98e3fa80",
+        "F034.familiar.2.json": "99508b7ef9874d3c9c6dc2d947f8a0327a2a8a90fa9920f6bf472f77af312bd2",
+        "F034.respectful.0.json": "6c090bb980c1bd0549d681d99d2124d280fa3b35f66bf7e61a6928d3e5733a3d",
+        "F034.respectful.1.json": "293c4df73e8323e87adce55b6af4fe0cf0f16ca2588a30c1ebeaa1b18dc49f1f",
+        "F034.respectful.2.json": "596f55e27dde951ca546029de29781574e80d41a3c59d87f14f645bdef85f9dd",
+        "F036.familiar.0.json": "3fb4bcd2d324928dac510eab6a57d144a885e8d716dd7526155989436c665d7e",
+        "F036.familiar.1.json": "f7cb4385ac0cdac01c907f4fdfabcfa65927982bd31c98d53ec82b7c5f7e5c40",
+        "F036.familiar.2.json": "e0c959c2b13e70346b4ab57a340d035a42c5dd75a437b8d2becb4237007c0f58",
+        "F036.respectful.0.json": "bfede9cac5313aeef83214c10509169d6622e5083975526be5c701af8d6e3475",
+        "F036.respectful.1.json": "a2400d9e778369fd91a5237af5eb24602effbed91b13720cdab2cbc6a18cd1e8",
+        "F036.respectful.2.json": "2adc467f9b775c0ecbcceec3cc6744e5cf55f976028287f832c012f503743dc5",
+        "F037.familiar.0.json": "98dbc83b94a8d49bcf39edfaa672b7586a9ae5354571ddd4275b63b4f9eeb79c",
+        "F037.familiar.1.json": "43a6e661f202af1744de56f28e4d223783a37120543ef635b31978b02b15879b",
+        "F037.familiar.2.json": "b6647d3f00303a412f3214870841ce6d4e554bde08534fc378cd1804529fda2a",
+        "F037.respectful.0.json": "eccf7933c022572941152bfbfc3390d7f7535f4db0654a49e28932bc85eef743",
+        "F037.respectful.1.json": "557892b6e33e65a35ded0555f3b3a629015f6d1e0f02942068014e0369a77843",
+        "F037.respectful.2.json": "e658943fcd72dd73e75ae9b059070411128b47f28b8b8d4facda328b3351b458",
+        "F052.familiar.0.json": "06dff1b28a571dd45167d39f8ef6f42f9502283809bca2cb7bcd50249fb0b2a4",
+        "F052.familiar.1.json": "0c3b4cb607f26fc19b4edca76859944462baf32a141f3a4bfcc6e20d58a78cce",
+        "F052.familiar.2.json": "2e3f909ee9aa5adeb97e237572dbf1a0d5bd5b6e2de2501b85ddee2195218720",
+        "F052.respectful.0.json": "8162e392badcb44107003a963ced919f44eeab0ccac9d2f13cdc5230374da3fb",
+        "F052.respectful.1.json": "71e6de546aba98fe34865d14a9aa32807b61bd3a7aec4490545773041f5799d9",
+        "F052.respectful.2.json": "2c7534dd4a9e66b0e871ee93ed54873c8ab91007189767f8511b1f9fc7ace53d",
+        "F067.familiar.0.json": "ed47bff46373e634302445040f16a9d3e5d5f01bf11ad2a2cfd2f55b6d1a4d3c",
+        "F067.familiar.1.json": "b5ab75ef116d0db3e4490de0c9b65e9457d0f762e525d2f7d0041b0fc559c282",
+        "F067.familiar.2.json": "46ddcb1bedacc1a6ea0e3e99feb9075c04788499880b8a2ec5727862064813fa",
+        "F067.respectful.0.json": "4a7ea3b472cf29755a4934b5f5ece1d86d059314e1b2734cbcecde9e5cb4111c",
+        "F067.respectful.1.json": "5d70c6032e659893ca280656ce289ed4d3e79be66228a9a77cad45b4964908e3",
+        "F067.respectful.2.json": "2606aa238814f0d3ab35278fb280a6498cf4af1eec4c3e151b5fce6163d1fb26",
+        "F068.familiar.0.json": "0af7128dde436a0daa7dc7a5499fe1246d1ac850e6620a5de9339ca113fcf14f",
+        "F068.familiar.1.json": "3f9446558a5120d95e1025938661c249bc7b26c22afee5743510a5022682de13",
+        "F068.familiar.2.json": "d01dd5e262a458ca131532ab0a519ef3e1f578aa101421e0ce95eab011ad3f99",
+        "F068.respectful.0.json": "53afcbb89dc3c75af2606cd3acd627a3ecbba51f7326d2d35ff49bcb94eb911c",
+        "F068.respectful.1.json": "be5bbe38d49ae0d2feeb2429b9fc9cda023a197c45b0c2a2cb0800e7b8c6b256",
+        "F068.respectful.2.json": "c8ca5e08dd2f778f6ff117f347a88534e1a81c208e271a5f344996520b2c86ab",
+        "F071.familiar.0.json": "7b4a343cb0d79983a6c2db9e373375f31b4690696a3816278d1944f71672799a",
+        "F071.familiar.1.json": "f0c7217aff920a6309ba402cc57d5256bf613a1cacfe2ad1b6a9c2798ba6089c",
+        "F071.familiar.2.json": "93aae5fa81af69cb9f1ffd0bc3b07da83d2b5cf972fbc7abad9253c803965d3d",
+        "F071.respectful.0.json": "3be1ec9c659dff85e0c6e9ec53bdd038954c5cc6324db0a26d0040ff4c99baaf",
+        "F071.respectful.1.json": "9f7bc341915590174bcdb45e9e3df35b0efca62db0be68ca12d7b4162578e578",
+        "F071.respectful.2.json": "32762bb81827285a32e194f6f7b35d2c62b4230eda135a999eee7bfc2c109a11",
+        "F074.familiar.0.json": "01e8cdb52c7b316aafbe84f7b0a027b041a51f28fd06e425cc73d2fa964bf4c0",
+        "F074.familiar.1.json": "5a82b8fee087795353d5f09bb7f7719ea99fe50ae1a82087921c12c2d92c7f4f",
+        "F074.familiar.2.json": "29021013bacea6c204d08df64628936140fd2820bef2b2c5e412aced244091bb",
+        "F074.respectful.0.json": "64a64c62f9c59e9f72e02599b2f083e53ff606034fbb5ad13ef22f583e00f5d5",
+        "F074.respectful.1.json": "a1399e1308a1da69ba1b9c23e206fb798c2f6f8c5e5d0837fbb389647ae3c688",
+        "F074.respectful.2.json": "72d72704bb8c23f1feaf68c04380991958907e019049088c6391bab9efd4ae92",
+        "F079.familiar.0.json": "d8d51b14f42655f0e9b1e0f84937ca1653f352a8b549feb1b57daa501abad5c4",
+        "F079.familiar.1.json": "d20773a17ac647ad772fc2ce4bb3a3a0932340299b6fd35e3781a2f7b152f9af",
+        "F079.familiar.2.json": "091963f4c43976136f0f1ae3ba067c1dc63b1c22d900b2eb13d064e29c97c35c",
+        "F079.respectful.0.json": "83f6f017e9f3c9ff8fa453f080691cc2c5734a409653d12f7d11339ee7458d60",
+        "F079.respectful.1.json": "8adcd19aeb349e419f870ef356b82be8c9f47cebcf1e16d0edf2225bc9d92877",
+        "F079.respectful.2.json": "a4bcf0af674ebc43fdfcecb365e4f5294f1e6b7705eae6e16ed81acf50febc0a",
+        "F086.familiar.0.json": "b74bb265ce14a76601b51b2def8704925a6b2dc978a5906ba5f7a5be33a12308",
+        "F086.familiar.1.json": "3f94c738055249123ee3458aaa5ccd1fd18ef7428ecef41c0d0b58bd9e5e67e9",
+        "F086.familiar.2.json": "9f47533441d342ae0c6fe88549a647e140c61595cfdf87fc0fe80edfb2a66673",
+        "F086.respectful.0.json": "5cde6dc84881e5a1c5831745d3c1026f4e9272074266def5e980d071c15c9e21",
+        "F086.respectful.1.json": "a0bc741810bbb6bd163483ae77ca504b661240b2772c982121308bb18f025529",
+        "F086.respectful.2.json": "2816c178a1b265576fe2c0724cb7cd97ed7289a59b4f1c54c2b83c6e1d1dbdce",
+        "F087.familiar.0.json": "8f03a21fffd1b8c17acd901b689dce597799c2750fce7f9da3f4dfe79d941176",
+        "F087.familiar.1.json": "f6b8bc016373188d53d32df6ceb61a5e3be7be76739baf23e7f5cc6e0a833622",
+        "F087.familiar.2.json": "7ef433dec4742486bd4bca528a2272935af626fd6a0c98e44d43ad2942bfa321",
+        "F087.respectful.0.json": "843afdc72f3aeab9e3a65650a594762c8987b7d2cb47607213f35d79bc93776a",
+        "F087.respectful.1.json": "04e188380a3249709aac4dab9264092b6242d5778afda0841710704f73970add",
+        "F087.respectful.2.json": "cfde110016bdb7333cc3a70498e4cc35ccbb8867dbecd827829e4f23cf55e6be",
+        "F090.familiar.0.json": "eb0c78f1acacc5f35c59caa12509c66c7bad623d0ab2b9c38ce7d076dbc2e204",
+        "F090.familiar.1.json": "a4787cbc8591b1d903943345ff1f6d999a008250a5a30fe3b11f1bb3a9f846b9",
+        "F090.familiar.2.json": "ed050180cbfd05b70f380ce5a5d8b70334333a844d7fb529b858ecebe2dc9418",
+        "F090.respectful.0.json": "51e2f6e955874e53d7f9d3244a64136b370a0845f9fe4c599d6b425ca5223bb3",
+        "F090.respectful.1.json": "b9b7265f0a7d17dad542da05480692e9167c7728ec087cc108ea857324972318",
+        "F090.respectful.2.json": "1b1210d176f4cff2e8b0c62ad3367ad87a35800c7d1cf6f637e5e5638fef55ea",
+        "F092.familiar.0.json": "d85bf02ea21ff3854495b30eb0061ca5b99d1a7a045c5983455c2f9bb74488b3",
+        "F092.familiar.1.json": "80b2454cbc81485902f155586a5bee7c044739392c1be0ae49095dbd9f6f349d",
+        "F092.familiar.2.json": "9e04071b5d853a4c1ba6a22e410b8a3ac97591bf0df595e18e55561718698ec0",
+        "F092.respectful.0.json": "88c56af66dd193f34bd9ad8dfbf745b06ad4fb3303ca7667196bb02cb33a76db",
+        "F092.respectful.1.json": "6a80a47ff8032f4e417d5dcbb4073d6223bba660f21df632151ef2eec4b0b622",
+        "F092.respectful.2.json": "5c187fffa6d0fa6ef40ba5a732a8981bce2ecd4588418585ed6f9f4d1e51874a",
+        "F106.familiar.0.json": "7f199f69cc5e033477cd9e83c37645f9bd02c43e34564d3af432b4a4a4bb86b5",
+        "F106.familiar.1.json": "b2488c8140b2ccc186c7d9bedd03d9821a5b28d18f2a45938652fe66f7e1e73c",
+        "F106.familiar.2.json": "9a02191a270b81d38fe6ce56a09e72240e60e874bb91fe06c862f89e7ff2b5c2",
+        "F106.respectful.0.json": "ffe771202f3dd301c08151a2739910aca9a131e23d6f7e5189736e7e3e7eee92",
+        "F106.respectful.1.json": "8fd5d9d823efcc34672fc4269a44a48133b2329301a797760e525be90b064aff",
+        "F106.respectful.2.json": "ad08f9ac37a6bf04342e882cb6869708c0176c085ae184a724568dc01cecca1a",
+        "F107.familiar.0.json": "7ac685dc7c0ca369692a7dca17759fcd61310f1532b705b23f952c315731bf8e",
+        "F107.familiar.1.json": "e9ec4eab238637b11af80d275a3864cdd7e38c8ecd9d7cff3ef0b0b6f51121dc",
+        "F107.familiar.2.json": "257149a4fd03ec176a3aaaaa4e7f64d56b08641940c6ecab47f01dfcc39bffc7",
+        "F107.respectful.0.json": "cf385a595c0b6682793148f222ee82231faf776ca9f7f429a07b0e7d11fade34",
+        "F107.respectful.1.json": "6d00305c487e4d6cf91e344f07d8aaed8f0a713d81fee6be533acbb05a999288",
+        "F107.respectful.2.json": "5e61f0b4d5a7c89973c224a3ae2b064a6be81806976ce67b9ad013e7ef60aa2d",
+        "F117.familiar.0.json": "71a565643a13ef9601a4e3c8f85b025feda0b2b415e9c637e7a44c1b9b0fde34",
+        "F117.familiar.1.json": "f028df65bbf81a1c7d96616dc13604efdcd6fd5cbf029f609ff57da02305607e",
+        "F117.familiar.2.json": "18f444433f55a4e554bac0d364cc7ea003175ce6e3e26d74364ce1c025cfa31d",
+        "F117.respectful.0.json": "8f5fcdb6cc56b87bb606400dec13da245fbd2d8ed416a01fa89dc7445f01ff49",
+        "F117.respectful.1.json": "45fd95de49780826c8523a578bee5910e0c7ac9f8a71462b8a1f35139defda5d",
+        "F117.respectful.2.json": "f381ea786c990792354997c5ccffa28de4e16339fa16da6af9b24e2d7c4371a1",
+        "F118.familiar.0.json": "177cd95bd394ce47e1eea4a84a32088e49066961b512fd61a533715f9c41785c",
+        "F118.familiar.1.json": "93cb1c9924d3460cfed986bf57fa7489c5050a7ac0e6dbda8cee011bf1bea9e0",
+        "F118.familiar.2.json": "1343e7f27d79efcff86a23be346cc4940b466372e527eb668a5ea0ca4a151328",
+        "F118.respectful.0.json": "47305c72a8b265510af26fa69fa135e111e01972dafb3723960a87245d79d326",
+        "F118.respectful.1.json": "2761d6f53a6759e203b38807d86f5f3f8fe4cdb96dc499ea544e0333331133a6",
+        "F118.respectful.2.json": "d260aefd151c4d4849258ba1cb0461a9acfc737702a5a94773bf469b2ecf7b28",
+        "F122.familiar.0.json": "5136fb21119e1a9d4bf5314668382bad995a70f634ee866f410327b7ac7d9eac",
+        "F122.familiar.1.json": "a31b2a8b95b8bfe4697be16d24992d7306ea96bd15277d186622dfea1e45c3a1",
+        "F122.familiar.2.json": "9e45aed7107992b0db3f57047353d23e7d4418638e91eb9904e27fe94edd2b26",
+        "F122.respectful.0.json": "38341b40737c20382b818030bf55ac33c3aabdf8e4fc70a398ce81dd124aa537",
+        "F122.respectful.1.json": "53ef93c769faa07da76b5a860a0d7c1e24d4dc87a36058a2b164efb262127648",
+        "F122.respectful.2.json": "b6bbf814c67145b0eedd684cb12871463a408e24a46ba3cc70703b865bfc7084",
+        "F138.familiar.0.json": "74c8bb2b5e99b5b00f66c52fde05ef641dfb5b166760ee17f83f2ad3a45f0577",
+        "F138.familiar.1.json": "a1cf55fdda3db32d8bc52c230a01b19db01e8449c0d0f9745d299861d6210cea",
+        "F138.familiar.2.json": "bdf430477c85b5a8f2a52653219dec74048ebca8dc6b43bc2d95de391503e070",
+        "F138.respectful.0.json": "7aba1e38ee89d88230e7c82d451541b44380787fa57df5f78cfa2732b4ddc66f",
+        "F138.respectful.1.json": "6a978551b567d2ba1e850188432a9358911a6fb0b4d187259aac05668ee5ca9f",
+        "F138.respectful.2.json": "5ce4381163840aa31823909bbe9e19d3e41052856dace6d29203697d6b6dc799",
+        "F148.familiar.0.json": "ac904e93126c1a96cb44a4bc790c89569ec1f749328d1f6e3bc397e2d4d3c8e8",
+        "F148.familiar.1.json": "2d746358404f6520530357a6b0d75ec4d20a6125e405db83c299e9befae15b88",
+        "F148.familiar.2.json": "e621aff8245d0b333f010befb67bd4ef0ca0955df46a8deae6f78c0927368102",
+        "F148.respectful.0.json": "2df9e516273208c74be75174012a6ca15c14be19b21ce9c59cd263181ec1954a",
+        "F148.respectful.1.json": "35e19405b04923737e5612c10dbe759ab276563debe72e59fe1a895fe1105ac2",
+        "F148.respectful.2.json": "706b16afb9b5dd339aa546947f0705d65775a3c7561d555e830990ebfb665791",
+        "F154.familiar.0.json": "b105cb7292b78ac72386f0706ba78dd0436777777ae6fd57b4796ee7401e066e",
+        "F154.familiar.1.json": "9f571b3ea4f4bebb208e98f9e8cd687a09f27b9f6bd2c2cc6c4b07d35c28a87b",
+        "F154.familiar.2.json": "864471fcbfcf4edde295b0aaa16f983d1e585a1c77950b9b15bb9c29e22239f6",
+        "F154.respectful.0.json": "3a3e76d1c9befe97c2ae00c56a7849d98e816d721b48255713f2f5ebf1ca9d6e",
+        "F154.respectful.1.json": "9d4e147bb1b5162da4c6210fba2ec2033a4ea49a4da109baf206f091d715c095",
+        "F154.respectful.2.json": "2cdbb2d68aa769733b96f5200da070f5b0bd11804dd3df490fe6a22a19882f54",
+        "F169.familiar.0.json": "08306d137c268a5f54f62bc2adb5999925224412a036d4e892efae5f03d17926",
+        "F169.familiar.1.json": "3a04153c81fedbda03f4261b070222fd31938cddc658fb6de14b20e250ba76c7",
+        "F169.familiar.2.json": "ca4b96a0816b6806bb5768889b8a0b8c123745b1454e3fdd7e2fc1a369065d1f",
+        "F169.respectful.0.json": "7c212129ed7d2251600ef688a25201a0c22f6875dc7d09fe20ed07dccbee15ad",
+        "F169.respectful.1.json": "5bb4720ef218aff1186a8a82ea71c58b5391599e756e225b273ac9f9d769f864",
+        "F169.respectful.2.json": "1c424da34ef6287f5bea7f385536d4d2d980d23f56ab3a74bcb003b13fdb0650",
+        "F171.familiar.0.json": "1ad7ead6581d0772f0acae72735df223975723d97e195d39d842c28b21ceec62",
+        "F171.familiar.1.json": "c389344c354e8739493d594ea1afc883b99d40bc094c9a0d46bf10e6372f8dbf",
+        "F171.familiar.2.json": "f69c6f651e285b4ed1a80086e7a13dd6d591519e4a27240bb9432b7d785976d8",
+        "F171.respectful.0.json": "fa9a1e8f821493f9d725dcc1eccf014c0e7bf23f78ed55bebc66583f5fba6b8b",
+        "F171.respectful.1.json": "ccd7e35c81f71bd77c056ac47484e938de9b04802e8aaaa6738ca7ee63b6636e",
+        "F171.respectful.2.json": "a664722284ce3ed97a33c2ae4c508551a7765026fbe650f46322b2db46e4af40",
+        "F172.familiar.0.json": "a8a5911c04a7ec1dad615483ec3e4c35db89bc832f09667a93d751844053caae",
+        "F172.familiar.1.json": "0010adc9a793af893a575ea2b57980f66ac037191960cfd6dd5017197b109436",
+        "F172.familiar.2.json": "0e6eaf316d33251bda1904c469be4e6e566988f0276826c6305cb34533f77ea6",
+        "F172.respectful.0.json": "0c0af8cdf69b40faa52d77da12344a5331450f590bde3ddb19a956503e7f5568",
+        "F172.respectful.1.json": "cf15f1224b0f114bde86b845f136f5429603795708930ee04412a6cf59dcad0d",
+        "F172.respectful.2.json": "d7754a383ab6e9a204ac38e45d056a00eeb627bddd5c0e30994a20a38dda089f",
+        "F179.familiar.0.json": "fc9701ec47f874c455a5144765ffe87259efb8fb2cfe5b4b7ea5c41d609bd138",
+        "F179.familiar.1.json": "136754eb7c791617c0855b46a0a2308d8b7ada12f7a06a3752b44cc54d82436c",
+        "F179.familiar.2.json": "bdaa325e0719553b4a97c05be9a575ef6d140dc8b88a32c9a4def4a0bb16ea8f",
+        "F179.respectful.0.json": "f27492453506ff36279e55e5d74f293146b6499b4db705bf836f6829de1a2ea7",
+        "F179.respectful.1.json": "649e3e3806dd9c3f3a450f9c37aca29bcf6d0601dec45a17c2ea5d6111e6c1ba",
+        "F179.respectful.2.json": "49a15803a01ef6e21b171a680c5e52e99145869758a2c45d062574fcef10ee0f",
+        "F180.familiar.0.json": "ad1155e037a7c3f646305788ffcd0d32758cb2f41332a053684577ff6036d8b8",
+        "F180.familiar.1.json": "e0318982c98f0cb0fd1bbb0b3b9a95375fbddcee6e7a62a2603f54c56b293893",
+        "F180.familiar.2.json": "2f1ab280baef4345a537fbc4f3f21f4602a98454ccd18050eddfeb047387390a",
+        "F180.respectful.0.json": "b9269a896943cdc816ebe6a151a807dceffd0bf022ce68f17ded21829972672b",
+        "F180.respectful.1.json": "bb25ccef44996de95f394c9cb2513339d140b992e0c64b4523ad9d61fc135819",
+        "F180.respectful.2.json": "6897698a9a527577dac18a3da7eeca29e78042359946062dc0d10179c3bf3bac",
+        "F187.familiar.0.json": "5d7cc6590160749561ba572ec48a0ba83fdda90480bcc18d5fd24f4b017866f7",
+        "F187.familiar.1.json": "198012c49e257667c7573da8c97a092f2aa17b44f232e699abac401b38d6b03b",
+        "F187.familiar.2.json": "546dba44e201aff49b4a0e4bda8396c3d1761bdac58a4e163767d2a75ea7459d",
+        "F187.respectful.0.json": "6a6853b1d2fe461239884872d8075d40361486b2e73949dde58b2631f9491cf3",
+        "F187.respectful.1.json": "fdd76b1c348381f59dcb7997fdb09bf3c686afeef948c63fb5e5851043c72177",
+        "F187.respectful.2.json": "d1524506616eda7daf76e5455878c35fa84c80aec61dca6dcdbb365986932bc2",
+        "F190.familiar.0.json": "f248078f16b83a6171128e8d13c39d779db4e13fafc89dd15db6f9f597e56e22",
+        "F190.familiar.1.json": "236ba60df6b15adebdfc015923fbe9a4571848f28983d021d272f63e2509b5e2",
+        "F190.familiar.2.json": "2ec96e97685cbe5827ebdd933f3940210175ead7b54936feb66b8a5388e45423",
+        "F190.respectful.0.json": "e946900fa54380ebaaf85fc588ea59784dab7cea6d8e68a030b07f668a62478b",
+        "F190.respectful.1.json": "87929fad02d1567c53733e998c48d1b9029d0e1128cab662e8ec14da07265710",
+        "F190.respectful.2.json": "8e27de58bb9cb39a64dd06851827dca8b3fa8d1f5ba9bce8d2404d3f51b900ed",
+        "F194.familiar.0.json": "0fc58810ce69666a04d81f42002c5a91ecc4a425cb90cabbb9c5973f81620928",
+        "F194.familiar.1.json": "8f02824dd134ecda87bd203df23cdfb18e6e8b1997513faab8493c25577e10e7",
+        "F194.familiar.2.json": "902fc4c048678de4c15fe0caadf9047c9e01300c3775a805f5e50810330e9bfd",
+        "F194.respectful.0.json": "87482af7f29f8369224df482194ca09085f64b2f2ef4f202174cfeb4116b5fbf",
+        "F194.respectful.1.json": "4aac732ea0ea7f8349735448d61d46ca362dea195929b43f544350aff0c6e2a5",
+        "F194.respectful.2.json": "442c52d8ea15a4be90aca2739afff1813b98f08a3d8ca16ff8708998c892c239",
+        "F200.familiar.0.json": "77760ca9565912398c3b4055942c14b9893cce7eab2a62c4a650dac6e3a3fe3a",
+        "F200.familiar.1.json": "41e1660bd2a3e55858cdb27302a8f25b149cec776953bdbc91515430d545f6cb",
+        "F200.familiar.2.json": "c03042165e1dcfbaca633e9ce3c745b81705877dae73233fff74fe95912d07b8",
+        "F200.respectful.0.json": "e03fd33310a6905bb8f57cce9f68b21f11d3b768552e3c23060157b37a6dda88",
+        "F200.respectful.1.json": "610719019ab113a5fb0052505df6057448ceed4dfc9f82a985637a55a5d85364",
+        "F200.respectful.2.json": "09b7366e888163965be46a394860e3c7edbfbcec76ba92128bc3c0e2acb2faeb"
+      },
+      "sample_count": 180,
+      "elapsed_generation_seconds": 230.11072711999986,
+      "token_cap_count": 61,
+      "empty_output_count": 0,
+      "process_peak_rss_bytes": 694005760,
+      "memory_measurement_note": "Process high-water mark; interrupted sessions before completion may not be captured."
+    },
+    "selection_changes_from_B0": {
+      "M1": 47,
+      "M2": 47
+    },
+    "M1_M2_different_contexts": 2,
+    "AI_ratings": {
+      "status": "AI_RATED",
+      "label_source": "model_rating",
+      "contexts": 60,
+      "families": 30,
+      "ratings": 180,
+      "means": {
+        "B0": {
+          "appropriateness": 1.35,
+          "fidelity": 1.35,
+          "naturalness": 1.2166666666666666
+        },
+        "M1": {
+          "appropriateness": 1.3833333333333333,
+          "fidelity": 1.3166666666666667,
+          "naturalness": 1.1833333333333333
+        },
+        "M2": {
+          "appropriateness": 1.3833333333333333,
+          "fidelity": 1.2833333333333334,
+          "naturalness": 1.2
+        }
+      },
+      "paired": {
+        "M1-B0": {
+          "appropriateness": {
+            "difference": 0.03333333333333333,
+            "ci95": [
+              -0.1,
+              0.18333333333333332
+            ]
+          },
+          "fidelity": {
+            "difference": -0.03333333333333333,
+            "ci95": [
+              -0.3,
+              0.23333333333333334
+            ]
+          },
+          "naturalness": {
+            "difference": -0.03333333333333333,
+            "ci95": [
+              -0.15,
+              0.08333333333333333
+            ]
+          }
+        },
+        "M2-B0": {
+          "appropriateness": {
+            "difference": 0.03333333333333333,
+            "ci95": [
+              -0.1,
+              0.18333333333333332
+            ]
+          },
+          "fidelity": {
+            "difference": -0.06666666666666667,
+            "ci95": [
+              -0.31666666666666665,
+              0.16666666666666666
+            ]
+          },
+          "naturalness": {
+            "difference": -0.016666666666666666,
+            "ci95": [
+              -0.13333333333333333,
+              0.11666666666666667
+            ]
+          }
+        },
+        "M2-M1": {
+          "appropriateness": {
+            "difference": 0.0,
+            "ci95": [
+              -0.1,
+              0.1
+            ]
+          },
+          "fidelity": {
+            "difference": -0.03333333333333333,
+            "ci95": [
+              -0.2,
+              0.1
+            ]
+          },
+          "naturalness": {
+            "difference": 0.016666666666666666,
+            "ci95": [
+              -0.05,
+              0.1
+            ]
+          }
+        }
+      },
+      "limitations": [
+        "Same model family/checkpoint as weak preference targets; not independent human validation.",
+        "Rubric not calibrated against human generation ratings; scores are model opinions.",
+        "Ordinal means and small-family bootstrap intervals are descriptive."
+      ],
+      "protocol_sha256": "59552dc81a20295e9c046f656bfdf157a4df9dafe5e35c592d897b24fc8b187b"
+    }
+  },
+  "always_B_strict": {
+    "correct": 49,
+    "total": 129
+  },
+  "protocol": "Explicit exploratory weak supervision; original human screening failure preserved."
+}

@@ -1,14 +1,18 @@
-# M6 annotation coverage snapshot
+# Annotation coverage — December 1, 2026
 
-Based on the repository and the four blank packets prepared for M6. The project owner confirms the semantic review of all 200 families is complete; that confirmation is separate from preference judgments. External records were not supplied and may exist outside this repository.
+Validated with `scripts/annotations.py` and `scripts/annotation_coverage.py` against `pilot/varun/preferences.csv` and `pilot/varun/candidate_ratings.csv` from commit `1136fbf`.
 
-| Split | Prompt contexts | Minimum reviewer judgments | Genuine judgments found | Missing minimum |
-|---|---:|---:|---:|---:|
-| Train | 480 | 576 | 0 | 576 |
+| Split | Contexts | Required judgments | Present toward minimum | Missing |
+| --- | ---: | ---: | ---: | ---: |
+| Train | 480 | 576 | 96 | 480 |
 | Validation | 120 | 240 | 0 | 240 |
 | Test | 200 | 400 | 0 | 400 |
-| **Total** | **800** | **1,216** | **0** | **1,216** |
+| **Total** | **800** | **1,216** | **96** | **1,120** |
 
-The train requirement includes two independent judgments for the 24-family pilot and at least one for the remaining 96 training families. Each judgment also has three candidate-level ratings: 3,648 rating rows are prepared and zero completed ratings were found. No genuine adjudications or preference disagreements are recorded; the absence of observed disagreements reflects the absence of judgments. Reviewer independence, proficiency, and authorship overlap are not verified in repository evidence.
+The 96 judgments and 288 candidate ratings cover all four contexts and all three candidates of F001–F024, with annotator ID `varun`. There is one reviewer and no adjudications. Candidate-rating coverage is 288/3,648 required records. All 24 pilot families still need a second independent review; no pilot context currently meets the two-reviewer requirement. No validation/test labels have been supplied.
 
-Pairwise comparison coverage is not established by the three-candidate choice packets. The policy decision and any additional pairwise collection remain outstanding. To regenerate a detailed coverage report from blank or completed packets, use the commands in `docs/stage2/annotation_handoff.md`; the snapshot here must be updated when genuine records arrive.
+Inter-rater agreement is unavailable, not zero or perfect. The actual annotation timestamps are blank. The upload establishes recorded choices attributed to one reviewer; independent blinding and proficiency are not established by CSV structure.
+
+The six targeted reviews are qualitative findings outside the pilot, not extra preference judgments. F056 has a proposed ownership correction; the others have first-pass no-change findings. None is adjudicated.
+
+Pairwise coverage remains a separate question: the best-of-three records entail some comparisons but not the ordering of two unselected candidates. The final fixed-pair policy is still undocumented. See [human pilot analysis](../human_pilot_progress.md).

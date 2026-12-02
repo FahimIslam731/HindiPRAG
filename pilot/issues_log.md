@@ -1,13 +1,15 @@
 # HindiPRAG — pilot and issues log
 
-**Status: draft review queue; no human-adjudicated findings or pilot results.**
+**Status: first-pass pilot labels and six targeted reviews supplied by Varun on December 1; no second-reviewer adjudication.**
+
+See [current pilot results](../docs/human_pilot_progress.md) and the CSV issue log for the latest findings. The issue table below retains the original questions; open means not adjudicated.
 
 ## Evidence and counts
 
 - Canonical source: `data/draft/families.jsonl`.
 - 200 unique family IDs; 600 nonempty candidates (200 each A/B/C); 192 template groups.
 - 200/200 `preference_labels` are `null`.
-- Initial scope: F001–F024 baseline pilot (24 families). All are `not_started`.
+- Initial scope: F001–F024 baseline pilot (24 families). All have one completed review and are awaiting a second reviewer.
 - Supplementary targeted review: F031, F056, F072, F159, F166, F175. These six are **outside** the baseline 24.
 - Original/paraphrase text fields are distinct within each family. This does **not** establish semantic equivalence.
 
@@ -26,36 +28,36 @@
 | ISS-009 | high | F166 | Scenario: request another café recommendation; A: “Woh café band hai, koi aur jagah chalein?” | open |
 | ISS-010 | medium | F175 | Scenario: opt out of group photo; C: “Group pic mein mujhe skip kar dena, camera mood nahi hai.” | open |
 
-These are **review flags, not confirmed/closed errors**. The CSV is the editable source of record and includes reviewer, resolution, adjudicator, and decision fields; they are blank until real review happens.
+These are **review flags, not confirmed/closed errors**. The CSV is the editable source of record and includes reviewer, resolution, adjudicator, and decision fields; Varun’s first-pass findings are now recorded for the six targeted families; adjudication fields remain blank.
 
 ## Baseline pilot status
 
 | Baseline family | Template group | Topic | Status |
 |---|---|---|---|
-| F001 | TG_001 | study_coordination | not_started |
-| F002 | TG_002 | study_coordination | not_started |
-| F003 | TG_003 | requests | not_started |
-| F004 | TG_004 | requests | not_started |
-| F005 | TG_005 | apologies | not_started |
-| F006 | TG_006 | apologies | not_started |
-| F007 | TG_007 | scheduling | not_started |
-| F008 | TG_008 | scheduling | not_started |
-| F009 | TG_009 | congratulations | not_started |
-| F010 | TG_010 | disappointment | not_started |
-| F011 | TG_001 | study_coordination | not_started |
-| F012 | TG_012 | study_coordination | not_started |
-| F013 | TG_013 | requests | not_started |
-| F014 | TG_014 | requests | not_started |
-| F015 | TG_015 | apologies | not_started |
-| F016 | TG_016 | apologies | not_started |
-| F017 | TG_017 | scheduling | not_started |
-| F018 | TG_018 | scheduling | not_started |
-| F019 | TG_009 | congratulations | not_started |
-| F020 | TG_009 | congratulations | not_started |
-| F021 | TG_009 | congratulations | not_started |
-| F022 | TG_010 | disappointment | not_started |
-| F023 | TG_023 | disappointment | not_started |
-| F024 | TG_024 | disappointment | not_started |
+| F001 | TG_001 | study_coordination | awaiting_second_review |
+| F002 | TG_002 | study_coordination | awaiting_second_review |
+| F003 | TG_003 | requests | awaiting_second_review |
+| F004 | TG_004 | requests | awaiting_second_review |
+| F005 | TG_005 | apologies | awaiting_second_review |
+| F006 | TG_006 | apologies | awaiting_second_review |
+| F007 | TG_007 | scheduling | awaiting_second_review |
+| F008 | TG_008 | scheduling | awaiting_second_review |
+| F009 | TG_009 | congratulations | awaiting_second_review |
+| F010 | TG_010 | disappointment | awaiting_second_review |
+| F011 | TG_001 | study_coordination | awaiting_second_review |
+| F012 | TG_012 | study_coordination | awaiting_second_review |
+| F013 | TG_013 | requests | awaiting_second_review |
+| F014 | TG_014 | requests | awaiting_second_review |
+| F015 | TG_015 | apologies | awaiting_second_review |
+| F016 | TG_016 | apologies | awaiting_second_review |
+| F017 | TG_017 | scheduling | awaiting_second_review |
+| F018 | TG_018 | scheduling | awaiting_second_review |
+| F019 | TG_009 | congratulations | awaiting_second_review |
+| F020 | TG_009 | congratulations | awaiting_second_review |
+| F021 | TG_009 | congratulations | awaiting_second_review |
+| F022 | TG_010 | disappointment | awaiting_second_review |
+| F023 | TG_023 | disappointment | awaiting_second_review |
+| F024 | TG_024 | disappointment | awaiting_second_review |
 
 ## Triage priorities
 
@@ -69,4 +71,4 @@ These are **review flags, not confirmed/closed errors**. The CSV is the editable
 
 Assign a reviewer → inspect exact scenario and candidate text → record evidence and proposed correction → adjudicate with a second/third reviewer → apply an approved change in a versioned data file → add regression check → mark status resolved.
 
-Blank templates are provided in `pilot/candidate_ratings_template.csv` (288 candidate-level rows), `pilot/preferences_template.csv` (96 prompt-level rows), and `pilot/targeted_review_template.csv` (6 families). No scores have been fabricated.
+Blank templates are provided in `pilot/candidate_ratings_template.csv` (288 candidate-level rows), `pilot/preferences_template.csv` (96 prompt-level rows), and `pilot/targeted_review_template.csv` (6 families). Completed preferences and ratings are in `pilot/varun/`; no scores have been fabricated.

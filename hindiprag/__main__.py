@@ -27,9 +27,31 @@ def main():
     a.add_argument('--bootstrap-samples', type=int, default=10000)
     w = sub.add_parser('weak-poc', help='Run a separate synthetic A/B rule-based proof of concept; no human labels.')
     w.add_argument('--output', required=True); w.add_argument('--config', default='configs/ranking.json')
+    h = sub.add_parser('pilot-human', help='Exploratory single-reviewer three-candidate pilot analysis.')
+    h.add_argument('--preferences', required=True); h.add_argument('--ratings', required=True)
+    h.add_argument('--output', required=True); h.add_argument('--config', default='configs/pilot.json')
+    j = sub.add_parser('judge-pilot', help='Run blinded AI judge screening against the human pilot.')
+    j.add_argument('--config', default='configs/judge.json'); j.add_argument('--output', required=True)
+    j = sub.add_parser('judge-expand', help='Expand model labels only after pilot screening passes.')
+    j.add_argument('--pilot', required=True); j.add_argument('--output', required=True)
+    j = sub.add_parser('judge-experiment', help='Train/evaluate only against separately labeled automated judgments.')
+    j.add_argument('--labels', required=True); j.add_argument('--output', required=True)
+    j.add_argument('--config', default='configs/ranking.json')
     args = p.parse_args()
     try:
-        if args.command == 'weak-poc':
+        if args.command == 'judge-experiment':
+            from .model_judged import run
+            result = run(args.labels, args.output, args.config)
+        elif args.command == 'judge-pilot':
+            from .judge import pilot
+            result = pilot(args.config,args.output)
+        elif args.command == 'judge-expand':
+            from .judge import expand
+            result = expand(args.pilot,args.output)
+        elif args.command == 'pilot-human':
+            from .pilot import run
+            result = run(args.preferences, args.ratings, args.output, args.config)
+        elif args.command == 'weak-poc':
             from .weak import run
             result = run(args.output, args.config)
         elif args.command == 'train':

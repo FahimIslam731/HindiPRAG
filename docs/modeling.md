@@ -1,5 +1,7 @@
 # Fahim's modeling and evaluation workflow
 
+**December 2 update:** The exploratory AI-supervised run and generation check are complete. See [the final handoff](final_handoff.md) and [report](../Report/final_report.md). The earlier snapshots below describe the original human-release workflow and historical status.
+
 Implementation snapshot: November 28, 2026. The CPU ranking pipeline and generation/rating workflow are implemented. There are **no human-evaluated training results** yet: the repository has no frozen labeled release. A separate rule-based proof of concept was completed on November 29; see the final section. Tests use synthetic judgments in temporary directories and remove their artifacts afterward.
 
 ## What can run now
@@ -157,3 +159,7 @@ This uses A versus B only, with A as the synthetic familiar target and B as the 
 Source annotation fields remain unchanged. Synthetic targets are stored separately in a `WEAK_SUPERVISION_POC` snapshot, which the regular human-release loader rejects. Saved manifests declare `synthetic_rule_based`; prediction CSVs use `synthetic_target`, not `human_outcome`. All families are eligible by construction, not by reviewer validation. A labeling-rule oracle scores 100% by definition; B1 remains the independent text-based lexical heuristic.
 
 See [the completed run and team update](weak_supervision_progress.md). Those results demonstrate pipeline execution and agreement with imposed rules, not human register appropriateness, naturalness, or preference accuracy. The regular `train` and `evaluate` commands still require a frozen labeled release.
+
+## Human pilot analysis (December 1)
+
+Varun's 24-family first-pass labels are now available. The separate `pilot-human` command performs exploratory, three-candidate, single-reviewer B2 cross-validation within those training-only pilot families. It derives only strict comparisons entailed by the top sets, holds linked template components together, and reports tie-aware metrics alongside constant-candidate baselines. It does not create a frozen release or use the final validation/test partitions. See [the completed pilot analysis](human_pilot_progress.md) for results and reproduction commands. The earlier November implementation/weak-supervision snapshots above remain historical records, not statements that human labels are still entirely absent.

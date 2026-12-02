@@ -163,7 +163,26 @@ def main():
     targeted = read_csv("pilot/targeted_review_template.csv")
     require(len(targeted) == 6, f"Expected six targeted review rows; found {len(targeted)}")
     require({x["family_id"] for x in targeted} == target_ids, "Targeted review IDs disagree with issue register")
-    require(all(not x["reviewer"] and not x["finding"] and not x["decision"] for x in targeted), "Targeted review template contains non-verified findings")
+    # The original blank instrument can now contain attributed first-pass reviews.
+    # Accept recorded review evidence without treating it as adjudication.
+    for row in targeted:
+        fields = ('reviewer', 'reviewed_at', 'finding', 'proposed_change', 'adjudicated_by', 'decision')
+        answered = any(row.get(k, '').strip() for k in fields)
+        if answered:
+            require(all(row.get(k, '').strip() for k in ('reviewer', 'reviewed_at', 'finding')),
+                    f"{row['family_id']}: targeted review requires reviewer, date and finding")
+            require(row.get('status') in ('reviewed', 'adjudicated'),
+                    f"{row['family_id']}: invalid completed targeted review status")
+            if row.get('status') == 'adjudicated' or row.get('decision') or row.get('adjudicated_by'):
+                require(bool(row.get('adjudicated_by', '').strip() and row.get('decision', '').strip()),
+                        f"{row['family_id']}: adjudication requires adjudicator and decision")
+        family = by_id[row['family_id']]
+        expected = {'intent': family['intent'],
+                    'familiar_scenario': family['contexts']['familiar']['scenario'],
+                    'respectful_scenario': family['contexts']['respectful']['scenario']}
+        expected.update({'candidate_'+c['id']: c['text'] for c in family['candidates']})
+        for key, value in expected.items():
+            require(row.get(key) == value, f"{row['family_id']}: targeted review {key} differs from dataset")
 
     md = (ROOT / "pilot/issues_log.md").read_text(encoding="utf-8")
     require(all(issue_id in md for issue_id in issue_ids), "Markdown issue log does not list every CSV issue")

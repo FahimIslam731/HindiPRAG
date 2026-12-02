@@ -1,0 +1,21 @@
+{
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-4.1-2025-04-14",
+  "model_identity": "OpenAI GPT-4.1 snapshot 2025-04-14",
+  "api_key_env": "OPENAI_API_KEY",
+  "temperature": 0,
+  "max_tokens": 256,
+  "seed": 731,
+  "timeout_seconds": 180,
+  "order_audit_contexts": 24,
+  "experiment_pair": [
+    "A",
+    "B"
+  ],
+  "gates": {
+    "exact_top_set_agreement": 0.6,
+    "informative_exact_agreement": 0.6,
+    "all_three_tie_recall": 0.5,
+    "order_consistency": 0.8
+  }
+}

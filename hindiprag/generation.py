@@ -58,9 +58,12 @@ class QwenBackend:
 
 
 def generate(release_path, output, revision, device='cpu', families=None, pilot=False, backend=None):
+    return generate_dataset(Release(release_path), output, revision, device, families, pilot, backend)
+
+
+def generate_dataset(release, output, revision, device='cpu', families=None, pilot=False, backend=None):
     if not re.fullmatch(r'[0-9a-f]{40}', revision):
         raise ValueError('Pin --revision to a 40-character model commit SHA, not a moving branch.')
-    release = Release(release_path)
     ids = [f'F{i:03d}' for i in range(1, 25)] if pilot else release.generation_ids
     if families is not None:
         if families < 1 or families > len(ids):
@@ -74,6 +77,8 @@ def generate(release_path, output, revision, device='cpu', families=None, pilot=
               'seed': 731, 'enable_thinking': False, 'max_new_tokens':64,
               'temperature': .7, 'top_p': .8, 'top_k':20, 'device':device,
               'generator_source_sha256': sha(Path(__file__)),
+              'backend_environment': getattr(backend, 'environment', None),
+              'supervision': release.manifest.get('supervision', 'human_pairwise'),
               'direct_output_rule': 'first sampled response; no selection by quality',
               'prompts': {f'{fid}.{a}': prompt(release.families[fid], a) for fid in ids for a in ('familiar','respectful')}}
     if output.exists():
@@ -156,7 +161,10 @@ def read_pool(release, directory):
 
 
 def rerank(release_path, run_path, cache, output):
-    release = Release(release_path)
+    return rerank_dataset(Release(release_path), run_path, cache, output)
+
+
+def rerank_dataset(release, run_path, cache, output):
     features, weights, _ = load_run(release, run_path)
     pools = read_pool(release, cache)
     output = Path(output)

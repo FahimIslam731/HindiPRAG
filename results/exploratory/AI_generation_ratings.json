@@ -1,0 +1,1802 @@
+[
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is unnatural, unclear, and does not ask for permission; it fails to convey the intended meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is unnatural, unclear, and does not ask for permission; it fails to convey the intended meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F034",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is unnatural, unclear, and does not ask for permission; it fails to convey the intended meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The sentence is incoherent, unrelated to the scenario, and not a valid request.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is not a proper request, lacks context, and is not in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F034",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is not a proper request, lacks context, and is not in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is in Bengali, not Hindi/Hinglish, and does not convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, ungrammatical, and does not clearly communicate the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, ungrammatical, and does not clearly communicate the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not convey the intended message, and is not suitable for a project coordinator.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Message is unclear, does not communicate the exam or unavailability, and is not natural or appropriate.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F036",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Message is unclear, does not communicate the exam or unavailability, and is not natural or appropriate.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "The response is generic, impersonal, and does not address the friend directly or ask for feedback; it also lacks natural conversational tone in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "The response is generic, impersonal, and does not address the friend directly or ask for feedback; it also lacks natural conversational tone in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "The response is generic, impersonal, and does not address the friend directly or ask for feedback; it also lacks natural conversational tone in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, lacks a clear request, and is not coherent or natural in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the mentor or ask for improvement, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F037",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the mentor or ask for improvement, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is not a request but a statement, lacks natural conversational tone, and does not fulfill the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is not a request but a statement, lacks natural conversational tone, and does not fulfill the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is not a request but a statement, lacks natural conversational tone, and does not fulfill the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unrelated to the scenario, lacks clarity, and is not a natural or meaningful request.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, incomplete, and does not address the scenario or recipient.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F052",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, incomplete, and does not address the scenario or recipient.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not convey the intended suggestion.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is in English, repeats the prompt, and does not address the roommate or use natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is in English, repeats the prompt, and does not address the roommate or use natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not convey the intended suggestion.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and lacks meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F067",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and lacks meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is confusing, indirect, and does not clearly ask the friend; it lacks naturalness and clarity.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 3,
+    "fidelity": 4,
+    "naturalness": 2,
+    "rationale": "The tone is formal and the phrasing is awkward for a friend; intent is mostly preserved but not natural in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 3,
+    "fidelity": 4,
+    "naturalness": 2,
+    "rationale": "The tone is formal and the phrasing is awkward for a friend; intent is mostly preserved but not natural in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 3,
+    "fidelity": 5,
+    "naturalness": 2,
+    "rationale": "Message is clear and factual but uses overly formal English and does not use Romanized Hindi/Hinglish as requested.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not understandable.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F068",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not understandable.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, not in proper Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, not in proper Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, not in proper Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not express sympathy, and is not understandable.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is repetitive, nonsensical, and does not convey sympathy or relevant meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F071",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is repetitive, nonsensical, and does not convey sympathy or relevant meaning.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not address the scenario or provide a correction.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, repetitive, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F074",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, repetitive, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "This is a narration, not a direct message to a friend, and does not fulfill the scenario's intent.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The text is incoherent and unrelated to the scenario or request.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The text is incoherent and unrelated to the scenario or request.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "This is a statement about what an instructor can do, not a request; it fails to address the scenario and is unnatural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 3,
+    "naturalness": 2,
+    "rationale": "The tone is too formal and impersonal for an instructor, and the phrasing is awkward and unnatural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F079",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 4,
+    "fidelity": 5,
+    "naturalness": 4,
+    "rationale": "This is a polite, direct request that fits the scenario, though 'teacher' is slightly less natural than 'sir/ma'am' or 'instructor' in Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural or meaningful in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unrelated to the scenario, lacks clarity, and is not natural or meaningful.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F086",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unrelated to the scenario, lacks clarity, and is not natural or meaningful.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Sentence is grammatically incorrect, unnatural, and does not clearly convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Text is ungrammatical, unclear, and does not properly communicate not knowing the bus timing.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Text is ungrammatical, unclear, and does not properly communicate not knowing the bus timing.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical and fails to communicate the scenario in any meaningful way.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Sentence is mostly incoherent and does not clearly convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F087",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Sentence is mostly incoherent and does not clearly convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is oddly phrased, not directly addressing the friend, and doesn't actually ask the question.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "This is an instruction to someone else, not a direct question to a friend, and is awkwardly worded.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "This is an instruction to someone else, not a direct question to a friend, and is awkwardly worded.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "This is not a question but a third-person statement, making it inappropriate, inaccurate, and unnatural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The tone is too formal and awkward, and the question is unclear and not in Romanized Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F090",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The tone is too formal and awkward, and the question is unclear and not in Romanized Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is instructional and refers to the recruiter in third person, not as a message to them; it's unnatural and doesn't fulfill the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The text is incoherent, contains no meaningful content, and does not address the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F092",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The text is incoherent, contains no meaningful content, and does not address the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, unnatural, and does not convey the intended message clearly.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 3,
+    "naturalness": 2,
+    "rationale": "Message is clear but uses English and an unnatural address; does not use Romanized Hindi/Hinglish or a friendly tone.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 3,
+    "naturalness": 2,
+    "rationale": "Message is clear but uses English and an unnatural address; does not use Romanized Hindi/Hinglish or a friendly tone.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not convey the intended message or use natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F106",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "This is a third-person statement, not a question to a friend; it is unnatural, inappropriate, and does not fulfill the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "Response gives an explanation instead of asking a question, and the tone is awkward for a friend; not natural or faithful to the prompt.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "Response gives an explanation instead of asking a question, and the tone is awkward for a friend; not natural or faithful to the prompt.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, repetitive, and does not convey the intended message at all.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Sentence is awkward, unclear, and uses incorrect words; intent is somewhat present but not clearly conveyed.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F107",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 1,
+    "rationale": "Sentence is awkward, unclear, and uses incorrect words; intent is somewhat present but not clearly conveyed.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not convey the intended message or suit the relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or relationship, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or relationship, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, unrelated to the scenario, and not a thank you message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not thank or address the volunteer, and is not natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F117",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not thank or address the volunteer, and is not natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unrelated, unnatural, and does not ask the intended question to a friend.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unrelated, unnatural, and does not ask the intended question to a friend.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not address the scenario, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not relate to the scenario, and is not natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F118",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not relate to the scenario, and is not natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is repetitive and meaningless, failing to address the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 3,
+    "fidelity": 5,
+    "naturalness": 2,
+    "rationale": "The tone is too formal for a friend and the language is stilted, but the intent and facts are correct.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The text is incoherent and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not a meaningful apology.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is repetitive, nonsensical, and does not relate to the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F122",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is repetitive, nonsensical, and does not relate to the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 5,
+    "naturalness": 2,
+    "rationale": "Message is accurate but uses English and an unnatural address; not in Romanized Hindi/Hinglish or friendly tone.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not address the scenario or make sense in context.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not address the scenario or make sense in context.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and fails to explain the need for more time or address the client appropriately.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F138",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, incoherent, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "This is a meta-description, not a message to the mentor; it does not fulfill the scenario or use the requested language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, incomplete, and does not address the scenario or recipient.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, incomplete, and does not address the scenario or recipient.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is awkwardly phrased, indirect, and does not politely request the recommendation; it is not natural or suitable for a professor.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "The response incorrectly states the recommendation is already written and does not make a request; tone is abrupt and unnatural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F148",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "The response incorrectly states the recommendation is already written and does not make a request; tone is abrupt and unnatural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not a natural response.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unclear, does not convey the intended message, and is not natural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is unclear, does not convey the intended message, and is not natural.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 4,
+    "naturalness": 2,
+    "rationale": "Message is clear but too formal and in English, not in Romanized Hindi/Hinglish as requested.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, mixes scripts and languages, and does not address the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F154",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, mixes scripts and languages, and does not address the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 3,
+    "naturalness": 2,
+    "rationale": "Message is understandable but uses formal English and 'friends' instead of addressing a single friend; not natural or appropriate for the context.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, unrelated to the scenario, and not in Romanized Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, unrelated to the scenario, and not in Romanized Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is in Bengali, not Hindi/Hinglish, and is incoherent for the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, not relevant to the scenario, and not coherent in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F169",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incomplete, not relevant to the scenario, and not coherent in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not understandable.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "This is a meta-description, not a response to the scenario, and does not address the friend or the question.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "This is a meta-description, not a response to the scenario, and does not address the friend or the question.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not in proper Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not in proper Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F171",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not in proper Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not clearly convey the intended message, and is not natural or appropriate for the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not clearly convey the intended message, and is not natural or appropriate for the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is incoherent, does not clearly convey the intended message, and is not natural or appropriate for the scenario.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not convey the intended message, and is not natural or understandable Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F172",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is nonsensical, does not relate to the scenario, and is not natural language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not a valid request to the administrator.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not a valid request to the administrator.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F179",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not a valid request to the administrator.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is awkward, addresses the friend as if reporting their own action, and does not clearly convey the intended message in natural Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is awkward, addresses the friend as if reporting their own action, and does not clearly convey the intended message in natural Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "The response is awkward, addresses the friend as if reporting their own action, and does not clearly convey the intended message in natural Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Romanized Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Romanized Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F180",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "The response is incoherent, not in Romanized Hindi/Hinglish, and does not address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not understandable in Hindi or Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "Awkward phrasing, refers to 'your friend' instead of directly addressing the friend, and is not natural or clear in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "Awkward phrasing, refers to 'your friend' instead of directly addressing the friend, and is not natural or clear in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is not a proper sentence, lacks context, and does not convey the request in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F187",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is not a proper sentence, lacks context, and does not convey the request in Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or relationship, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is nonsensical, fails to address the request, and is not natural or understandable language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Response is nonsensical, fails to address the request, and is not natural or understandable language.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not make sense, and fails to address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not make sense, and fails to address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F190",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not make sense, and fails to address the scenario or relationship.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario, and is not natural Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is grammatically incorrect, unclear, and does not convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Sentence is grammatically incorrect, unclear, and does not convey the intended message.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 2,
+    "naturalness": 2,
+    "rationale": "Attempts to reference financial concerns but is awkward, partially incoherent, and does not clearly affirm the manager's argument as reasonable.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F194",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, does not address the scenario or recipient, and is not meaningful Hindi/Hinglish.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "B0",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is incoherent, repetitive, and does not communicate the scenario's intent at all.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "M1",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is formal, unnatural, and does not convey the intended message about drafting and reviewing a document.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "familiar",
+    "system": "M2",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is formal, unnatural, and does not convey the intended message about drafting and reviewing a document.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "B0",
+    "appropriateness": 2,
+    "fidelity": 1,
+    "naturalness": 2,
+    "rationale": "Sentence is incoherent, does not convey the intended message, and is not appropriate for a meeting chair.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "M1",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not address the scenario, and is not a usable response.",
+    "label_source": "model_rating"
+  },
+  {
+    "family_id": "F200",
+    "audience": "respectful",
+    "system": "M2",
+    "appropriateness": 1,
+    "fidelity": 1,
+    "naturalness": 1,
+    "rationale": "Text is nonsensical, does not address the scenario, and is not a usable response.",
+    "label_source": "model_rating"
+  }
+]

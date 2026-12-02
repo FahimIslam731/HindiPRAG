@@ -1,6 +1,13 @@
 # HindiPRAG — annotation-ready engineering and draft dataset
 
-**Status:** **Annotation-ready infrastructure; dataset draft, pre-annotation and not frozen.** This repository does **not** contain human preference ground truth or completed human-evaluated model experiments. A separately labeled rule-based proof of concept is documented below. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
+## Completed exploratory study (December 2)
+
+The full AI-supervised study is complete: 800 weak-target judgments, B1/B2/M1/M2 evaluation, 180 Qwen candidates, shared-pool reranking, and separate AI-only quality ratings. **M2 did not improve over M1:** both scored 9/13 SC and 16/21 JRA. This is not a frozen human benchmark.
+
+Read [the final report](Report/final_report.pdf), [editable report](Report/final_report.md), and [reproduction/presenter handoff](docs/final_handoff.md). Portable results are in `results/exploratory/`; the local reproducibility archive is `artifacts/hindiprag-exploratory.zip`. All 68 tests passed. Earlier screening reports below remain historical records; the expansion proceeded under a separately declared exploratory scope after the acceptability reinterpretation.
+
+
+**Status:** **Annotation infrastructure ready; partial human pilot labels available; dataset not frozen.** This repository contains **one reviewer’s completed 24-family pilot**, but no fully annotated/frozen benchmark or final held-out human evaluation. A separately labeled rule-based proof of concept is documented below. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
 
 ## What's included
 
@@ -11,7 +18,7 @@ docs/data_schema.md            # source schema and interpretation
 docs/annotation_guide.md       # detailed reviewer instructions and rubric
 pilot/issues_log.csv           # 10 issue flags, editable and evidence-backed
 pilot/issues_log.md            # readable register and 24-family pilot overview
-pilot/pilot_status.csv         # 24 unstarted baseline pilot families
+pilot/pilot_status.csv         # 24 pilot families awaiting second review
 pilot/candidate_ratings_template.csv # 288 blank candidate-rating rows per annotator
 pilot/preferences_template.csv       # 96 blank prompt-level choices per annotator
 pilot/targeted_review_template.csv   # 6 flagged family reviews, unfilled
@@ -24,7 +31,7 @@ validation_report.md           # automated checks and research limitations
 
 - **200 families**, with two English relationship contexts (`familiar`, `respectful`), each with one original English scenario and one English paraphrase.
 - **600 candidate response texts** in Romanized Hindi/Hinglish (A informal, B respectful, C Gen Z Hinglish), reused across four presentations per family.
-- **192 distinct template-group IDs.** These groups are provisional and require semantic review before group-aware splitting.
+- **192 distinct template-group IDs.** These groups are provisional and require semantic review despite the existing grouped split manifests.
 - `preference_labels` are `null` in **all 200 families**; this is deliberate and must not be mistaken for preference annotation.
 - **No additional Hindi dialogue input field** is part of the current English-scenario-conditioned protocol.
 
@@ -49,11 +56,11 @@ The script checks record shape, ordering, completeness, candidate tags, JSON/JSO
 
 ## Documented limitations
 
-**The 24-family pilot is not yet conducted.** The issues log includes proposals and observable text discrepancies, **not** signed-off human corrections. This package does not claim inter-annotator agreement, model accuracy, a human-validated training set, or final semantic equivalence. The sample of F001–F024 is convenient rather than statistically representative.
+**One reviewer has completed the 24-family pilot; the second independent review is pending.** The issues log includes proposals and observable text discrepancies, **not** signed-off human corrections. This package does not claim inter-annotator agreement, model accuracy, a human-validated training set, or final semantic equivalence. The sample of F001–F024 is convenient rather than statistically representative.
 
 ## Stage 2 infrastructure
 
-The import, blinded reviewer UI, coverage, grouped splits, backup/restore and fixed-pair freeze-gate software are implemented. Reviewer 1 covers 800 contexts; independent Reviewer 2 covers 416. No genuine preference judgments have been collected. The actual dataset remains unfrozen pending genuine annotations, independence evidence, required adjudications and documented fixed-pair mapping approval.
+The import, blinded reviewer UI, coverage, grouped splits, backup/restore and fixed-pair freeze-gate software are implemented. Reviewer 1 covers 800 contexts; independent Reviewer 2 covers 416. Varun has supplied 96 pilot preference judgments and 288 ratings; validation/test judgments and the second pilot reviewer remain outstanding. The actual dataset remains unfrozen pending genuine annotations, independence evidence, required adjudications and documented fixed-pair mapping approval.
 
 Run `python3 -B -m unittest discover -s tests -v` with Python 3.9+ and Node.js 18+. Tests generate synthetic answers only in temporary directories. See `docs/stage2/annotation_handoff.md` for private packet preparation and `docs/stage2/verification.md` for verification limits. Generated packets, answers, crosswalks and releases belong outside this public repository. Only packet-free interface source is published under `web/annotation/`.
 
@@ -67,6 +74,24 @@ python3 -m hindiprag --help
 python3 -B -m unittest discover -s tests -v
 ```
 
-See [the modeling workflow](docs/modeling.md) for commands, assumptions, tests and remaining dependencies. Training requires a genuine frozen release; the current draft has no preference ground truth. A separately labeled rule-based proof of concept has run; no human-evaluated model results are claimed. Generation plumbing is tested with a fake backend; actual Qwen inference remains unverified. The optional sentiment ablation still needs labels and implementation.
+See [the modeling workflow](docs/modeling.md) for commands, assumptions, tests and remaining dependencies. The final training command requires a genuine frozen release; the current labels cover only one reviewer’s pilot. Both a separately labeled rule-based proof of concept and an exploratory human-pilot cross-validation have run; neither is a final held-out human evaluation. Generation plumbing is tested with a fake backend; actual Qwen inference remains unverified. The optional sentiment ablation still needs labels and implementation.
 
 A completed exploratory run and suggested team update are in [weak-supervision progress](docs/weak_supervision_progress.md). Reproduce with `python3 -m hindiprag weak-poc --output runs/weak-poc-new`. This mode keeps synthetic targets separate from human annotation and does not bypass the genuine-release gate.
+
+## Human pilot update (December 1)
+
+[Varun's pilot analysis and experiment results](docs/human_pilot_progress.md) cover 24 families, 96 judgments and 288 ratings from one reviewer. A separate exploratory B2 model was evaluated with 19 held-out template-component folds within the training-only pilot. Its informative-context accuracy was 30/36, equal to always choosing B and below the lexical baseline's 34/36. This is not the final JRA/SC experiment. No source labels or fixed family splits were modified.
+
+```bash
+python3 -m hindiprag pilot-human --preferences pilot/varun/preferences.csv --ratings pilot/varun/candidate_ratings.csv --output runs/human-pilot-new
+```
+
+## Automated judge experiment
+
+An isolated AI-judging workflow now screens a model against the human pilot before allowing broader labeling. It preserves ties, audits candidate order, checkpoints raw responses, and labels downstream scores as AI-judge agreement. See [the automated judge protocol and commands](docs/automated_judge.md). This does not freeze the human benchmark or supply a second human reviewer.
+
+The December 2 local-judge pilot completed 120 requests and failed all four screening checks; broader labeling was blocked. See [the measured results and next option](docs/automated_judge_progress.md).
+
+The hosted GPT-4.1 pilot completed with 83.3% agreement on non-all-three-tie contexts and 87.5% order consistency, but failed the overall/tie agreement checks. Broader labeling remains blocked; see [hosted judge results](docs/hosted_judge_progress.md).
+
+Under the subsequent “all acceptable” interpretation, GPT-4.1 selections are supported in 32/36 informative contexts (88.9%), versus 30/36 for always choosing B. See [the separate acceptability reanalysis](docs/acceptability_progress.md).

@@ -30,6 +30,28 @@ class ReleaseValidationTests(unittest.TestCase):
         result = self.validate()
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_targeted_review_requires_attribution(self):
+        path = self.root / "pilot/targeted_review_template.csv"
+        with path.open(newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f); fields, rows = reader.fieldnames, list(reader)
+        rows[0]["reviewer"] = ""
+        with path.open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
+        result = self.validate()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("requires reviewer, date and finding", result.stdout)
+
+    def test_targeted_review_source_text_must_match(self):
+        path = self.root / "pilot/targeted_review_template.csv"
+        with path.open(newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f); fields, rows = reader.fieldnames, list(reader)
+        rows[0]["candidate_A"] = "changed response"
+        with path.open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fields); writer.writeheader(); writer.writerows(rows)
+        result = self.validate()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("targeted review candidate_A differs", result.stdout)
+
     def test_root_json_drift_fails(self):
         path = self.root / "families.json"
         data = json.loads(path.read_text())

@@ -1,0 +1,12 @@
+{
+  "status": "EXPLORATORY_COMPLETED",
+  "files_sha256": {
+    "summary.json": "112301bf6f49e6006643f098a00ad8c40223681e5c879921ca1bc2f31f5cbf2d",
+    "predictions.csv": "a720a30d3ab6343e2b0d48280102875ee024fcce1ca011f0bf20a4dd92ccf524",
+    "generation_selections.json": "56a5c3e15257a62de1cf7ee7df3cb1fd5538ffb0f5e57690fb9ee0c892b213bb",
+    "labeling_protocol.json": "5e45b16378a6230a9efb45d1ed27c813c5712acc593f40fa451d0ba8643a4870",
+    "model_judgments.jsonl": "4dcdeb85aabdf11b76a29dd5a0c11ec392b94337a920c809aaeca89ddca0bd50",
+    "AI_generation_ratings.json": "d6b0a327b6477cd9de37646ef7c78ea9c19cf18ad81724f17ca92720bf9b4041"
+  },
+  "report_sha256": "2fd0d917c2ba40a7eea091e8b027bbae963f8194afd9035d3cac24ea196f458b"
+}

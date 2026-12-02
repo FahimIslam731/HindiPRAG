@@ -54,7 +54,7 @@ def predict(features, rows, weights):
     return np.asarray(scores[0::2] - scores[1::2]).reshape(-1, 4)
 
 
-def heuristic(rows):
+def heuristic_scores(rows):
     """B1 uses observed wording and relationship condition, never candidate IDs/tags."""
     respectful = {'aap', 'aapka', 'aapki', 'aapko', 'aapke', 'ji', 'kripya', 'kijiye', 'dijiye', 'kshama'}
     informal = {'tu', 'tera', 'teri', 'tujhe', 'yaar', 'bro', 'bhai', 'tune'}
@@ -64,5 +64,9 @@ def heuristic(rows):
         words = set(tokens(row['response']))
         formality = len(words & respectful) - len(words & informal)
         scores.append(formality * (1 if row['audience'] == 'respectful' else -1))
-    scores = np.asarray(scores, dtype=float)
+    return np.asarray(scores, dtype=float)
+
+
+def heuristic(rows):
+    scores = heuristic_scores(rows)
     return (scores[0::2] - scores[1::2]).reshape(-1, 4)
