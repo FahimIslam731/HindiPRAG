@@ -115,3 +115,13 @@ The completed exploratory study shows that the software runs reproducibly on hel
 Varun supplied authored examples and the available pilot judgments. The team allocation assigns dataset validation/coordination to Devarchitch and implementation, experiments and writing to Fahim; it is not evidence that unavailable review rounds occurred. Missing author details are not invented.
 
 Code, pinned configurations and the original proposal remain in the repository. Portable tables, labels, predictions and selected responses are in `results/exploratory/`. The full local experiment archive includes models, raw judge responses, all generation pools and protocol hashes. Follow `docs/final_handoff.md` for commands and artifact locations. Secrets, model weights and runtime binaries are excluded from the archive.
+
+## Appendix: New human-label transfer diagnostic (December 4, 2026)
+
+After this December 2 exploratory report was finalized, Devarchith contributed 120 preference judgments for F025–F054; together with Varun's 96 pilot judgments the private single-reviewer snapshot contains **54 families / 216 contexts**. The new human labels were **not** used to retrain or reselect the archived models.
+
+A supplementary post-hoc check against the unchanged held-out AI-supervised ranker predictions found human labels for **9 test families / 36 contexts**. Of these, **8** single-winner judgments have contradictory “Equally preferred” rationales and were withheld; **10** unflagged C-only winners provide no A-versus-B ordering. On **18** strict A/B comparisons implied by unflagged human best-of-three preferences, **B1, B2, M1 and M2 all obtained 9/18 (50.0%)**. All four models made identical predictions on those 18 cases; M2-versus-M1 exact paired McNemar p=1.0. The shared 95% family-bootstrap interval was 25–75% (10,000 resamples of the nine test families; seed 731).
+
+**This is NOT a new SC/JRA result, human-supervised training result or frozen human benchmark.** The AI-target SC/JRA results in Section 5 are unchanged, and the two evaluations have different label sources, metrics, and eligible populations. The 18 examples are small and selectively chosen by eligibility; remaining candidate-level human ratings and direct A/B records are unavailable, and the 24 contradictory rationales across Devarchith's batch require clarification. The results do not establish general human agreement, model equivalence, or an improvement attributable to invariance regularization.
+
+Full methods, provenance, and aggregate outcomes: [December 4 human transfer evaluation](../docs/human_transfer_eval_2026-12-04.md).

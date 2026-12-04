@@ -4,6 +4,12 @@
 
 Varun completed 96 preference judgments and 288 candidate ratings across F001–F024. Devarchith supplied 120 preference judgments across F025–F054. Together, 54 of 200 families and 216 of 800 contexts have one attributed reviewer; 24 Devarchith records need clarification because their single choice conflicts with the reason “Equally preferred.” His ratings and direct A/B exports have not been found. No independent second review or adjudication is claimed; the original freeze gate remains in force. See [human integration and limitations](docs/human_integration_2026-12-04.md).
 
+## Supplemental human test evaluation (December 4)
+
+A **post-hoc transfer diagnostic** compared the *existing* B1/B2/M1/M2 predictions with newly collected **single-reviewer human choices** on the original held-out test split. Nine test families had 36 human judgments; 8 ambiguous records and 10 C-only winners were excluded because they do not establish a verified strict A/B comparison. On the remaining **18 human-implied A/B comparisons, all four models agreed with the reviewer on 9/18 (50%)** (family-bootstrap 95% interval 25–75%). This is **not** JRA or SC, and cannot be compared directly to the original AI-target metrics. No new models were trained. Human candidate ratings and explicit A/B exports remain missing, and the 24 conflicting single-winner rationales remain unresolved.
+
+Read the [evaluation method and limitations](docs/human_transfer_eval_2026-12-04.md), [aggregate results](results/human-integration/transfer-eval-2026-12-04.json), and [reproduction script](scripts/evaluate_human_transfer.py). Raw Devarchith preferences remain private.
+
 ## Completed exploratory study (December 2)
 
 The full AI-supervised study is complete: 800 weak-target judgments, B1/B2/M1/M2 evaluation, 180 Qwen candidates, shared-pool reranking, and separate AI-only quality ratings. **M2 did not improve over M1:** both scored 9/13 SC and 16/21 JRA. This is not a frozen human benchmark.

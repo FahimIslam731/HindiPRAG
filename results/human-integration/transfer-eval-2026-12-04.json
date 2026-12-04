@@ -1,0 +1,79 @@
+{
+  "version": "2026-12-04 supplemental human-label transfer check",
+  "analysis_scope": "post-hoc transfer of archived AI-target models to newly labeled human test contexts; no model fitting",
+  "human_snapshot": {
+    "families": 54,
+    "contexts": 216,
+    "varun": {
+      "families": 24,
+      "contexts": 96
+    },
+    "devarchith": {
+      "families": 30,
+      "contexts": 120
+    },
+    "ambiguous_dev_records": 24
+  },
+  "test": {
+    "families_with_labels": 9,
+    "human_contexts": 36,
+    "ambiguous_excluded": 8,
+    "c_only_unordered_excluded": 10,
+    "strict_ab_eligible": 18,
+    "models": {
+      "B1": {
+        "correct": 9,
+        "total": 18,
+        "agreement": 0.5,
+        "bootstrap_family_ci95": [
+          0.25,
+          0.75
+        ]
+      },
+      "B2": {
+        "correct": 9,
+        "total": 18,
+        "agreement": 0.5,
+        "bootstrap_family_ci95": [
+          0.25,
+          0.75
+        ]
+      },
+      "M1": {
+        "correct": 9,
+        "total": 18,
+        "agreement": 0.5,
+        "bootstrap_family_ci95": [
+          0.25,
+          0.75
+        ]
+      },
+      "M2": {
+        "correct": 9,
+        "total": 18,
+        "agreement": 0.5,
+        "bootstrap_family_ci95": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    "m2_minus_m1_correctness_difference": 0,
+    "mcnemar_exact_p": 1,
+    "bootstrap_unit": "scenario family",
+    "bootstrap_seed": 731,
+    "bootstrap_resamples": 10000
+  },
+  "provenance": {
+    "dev_preferences_sha256": "09414a49eb8b6984fe684c7e2662128219be698edd08ec7ccb7b145ee75843b2",
+    "varun_preferences_sha256": "45296ffce011205317f6293f8d65df1bd6055ef1c5eb11a127a64b52fec9cb1e",
+    "archived_predictions_sha256": "a720a30d3ab6343e2b0d48280102875ee024fcce1ca011f0bf20a4dd92ccf524"
+  },
+  "warnings": [
+    "Aggregate-only: private human rows intentionally not committed.",
+    "Human strict A/B inferred only when recorded best-of-three winner A/B and not flagged.",
+    "Human comparison is not JRA or SC and not comparable as a matched metric to AI-target SC/JRA.",
+    "One human reviewer per context; no independent review, frozen release or newly trained human-grounded model.",
+    "Only 18/36 labeled test contexts were eligible, clustered in 9 families."
+  ]
+}
