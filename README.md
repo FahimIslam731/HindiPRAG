@@ -1,5 +1,9 @@
 # HindiPRAG — annotation-ready engineering and draft dataset
 
+## Human annotation progress (December 4)
+
+Varun completed 96 preference judgments and 288 candidate ratings across F001–F024. Devarchith supplied 120 preference judgments across F025–F054. Together, 54 of 200 families and 216 of 800 contexts have one attributed reviewer; 24 Devarchith records need clarification because their single choice conflicts with the reason “Equally preferred.” His ratings and direct A/B exports have not been found. No independent second review or adjudication is claimed; the original freeze gate remains in force. See [human integration and limitations](docs/human_integration_2026-12-04.md).
+
 ## Completed exploratory study (December 2)
 
 The full AI-supervised study is complete: 800 weak-target judgments, B1/B2/M1/M2 evaluation, 180 Qwen candidates, shared-pool reranking, and separate AI-only quality ratings. **M2 did not improve over M1:** both scored 9/13 SC and 16/21 JRA. This is not a frozen human benchmark.
@@ -7,7 +11,7 @@ The full AI-supervised study is complete: 800 weak-target judgments, B1/B2/M1/M2
 Read [the final report](Report/final_report.pdf), [editable report](Report/final_report.md), and [reproduction/presenter handoff](docs/final_handoff.md). Portable results are in `results/exploratory/`; the local reproducibility archive is `artifacts/hindiprag-exploratory.zip`. All 68 tests passed. Earlier screening reports below remain historical records; the expansion proceeded under a separately declared exploratory scope after the acceptability reinterpretation.
 
 
-**Status:** **Annotation infrastructure ready; partial human pilot labels available; dataset not frozen.** This repository contains **one reviewer’s completed 24-family pilot**, but no fully annotated/frozen benchmark or final held-out human evaluation. A separately labeled rule-based proof of concept is documented below. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
+**Status:** **Annotation infrastructure ready; partial human pilot labels available; dataset not frozen.** The verified private snapshot contains first-pass reviews of 54 families by two reviewers on disjoint contexts, but no fully annotated/frozen benchmark or final held-out human evaluation. A separately labeled rule-based proof of concept is documented below. Files here are usable for annotation preparation and structural quality assurance, **not** a claimed validated benchmark.
 
 ## What's included
 
@@ -60,7 +64,7 @@ The script checks record shape, ordering, completeness, candidate tags, JSON/JSO
 
 ## Stage 2 infrastructure
 
-The import, blinded reviewer UI, coverage, grouped splits, backup/restore and fixed-pair freeze-gate software are implemented. Reviewer 1 covers 800 contexts; independent Reviewer 2 covers 416. Varun has supplied 96 pilot preference judgments and 288 ratings; validation/test judgments and the second pilot reviewer remain outstanding. The actual dataset remains unfrozen pending genuine annotations, independence evidence, required adjudications and documented fixed-pair mapping approval.
+The import, blinded reviewer UI, coverage, grouped splits, backup/restore and fixed-pair freeze-gate software are implemented. Reviewer 1 covers 800 contexts; independent Reviewer 2 covers 416. Varun supplied 96 pilot preference judgments and 288 ratings; Devarchith supplied 120 additional first-pass preferences, including validation/test contexts. His ratings and direct pairs and a second review remain outstanding. The actual dataset remains unfrozen pending genuine annotations, independence evidence, required adjudications and documented fixed-pair mapping approval.
 
 Run `python3 -B -m unittest discover -s tests -v` with Python 3.9+ and Node.js 18+. Tests generate synthetic answers only in temporary directories. See `docs/stage2/annotation_handoff.md` for private packet preparation and `docs/stage2/verification.md` for verification limits. Generated packets, answers, crosswalks and releases belong outside this public repository. Only packet-free interface source is published under `web/annotation/`.
 
@@ -74,7 +78,7 @@ python3 -m hindiprag --help
 python3 -B -m unittest discover -s tests -v
 ```
 
-See [the modeling workflow](docs/modeling.md) for commands, assumptions, tests and remaining dependencies. The final training command requires a genuine frozen release; the current labels cover only one reviewer’s pilot. Both a separately labeled rule-based proof of concept and an exploratory human-pilot cross-validation have run; neither is a final held-out human evaluation. Generation plumbing is tested with a fake backend; actual Qwen inference remains unverified. The optional sentiment ablation still needs labels and implementation.
+See [the modeling workflow](docs/modeling.md) for commands, assumptions, tests and remaining dependencies. The final training command requires a genuine frozen release; the available human labels remain single-reviewer and incomplete. Both a separately labeled rule-based proof of concept and an exploratory human-pilot cross-validation have run; neither is a final held-out human evaluation. Actual Qwen generation was subsequently completed and is described in the exploratory report. The optional sentiment ablation still needs labels and implementation.
 
 A completed exploratory run and suggested team update are in [weak-supervision progress](docs/weak_supervision_progress.md). Reproduce with `python3 -m hindiprag weak-poc --output runs/weak-poc-new`. This mode keeps synthetic targets separate from human annotation and does not bypass the genuine-release gate.
 
