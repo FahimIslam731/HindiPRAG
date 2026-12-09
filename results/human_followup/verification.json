@@ -1,0 +1,9 @@
+{
+  "status": "VERIFIED",
+  "model_artifact_hashes_checked": 10,
+  "tests_passed": 70,
+  "structural_validation": "PASS",
+  "saved_ai_model_manifest_sha256": "d4902716e70f9bc95f553f8ca55742c6cb27677ad446c08be5b7dd5ef65b1bec",
+  "report_pdf_sha256": "5ac786e225f03be2a6fd558b3c185d234bd68f47802884f3f896b77de745e0c1",
+  "human_report_sha256": "e6b5a6c7b9b687b1a3e39c48758f7968c7f50f7ea20e14969850ea1c760694ef"
+}

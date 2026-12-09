@@ -1,3 +1,4 @@
+import csv
 import tempfile
 import unittest
 from pathlib import Path
@@ -37,7 +38,20 @@ class PilotTests(unittest.TestCase):
             root=Path(d);cfg=read_json('configs/pilot.json')
             cfg['features']={'ngram_range':[2,3],'max_features':100,'interaction_features':128}
             write_json(root/'config.json',cfg)
-            result=run(pref,ratings,root/'out',root/'config.json')
+            # main appends blank expansion rows after the 288 real ratings.
+            # Include an unknown family too: unanswered templates are not data.
+            mixed=root/'mixed_ratings.csv'
+            mixed.write_bytes(ratings.read_bytes())
+            with Path('pilot/candidate_ratings_template.csv').open(newline='',encoding='utf-8') as file:
+                reader=csv.DictReader(file);fields=reader.fieldnames;blank=next(reader)
+            with mixed.open('a',newline='',encoding='utf-8') as file:
+                writer=csv.DictWriter(file,fieldnames=fields)
+                writer.writerow(dict(blank,family_id='F025'))
+                writer.writerow(dict(blank,family_id='F300'))
+            mixed_before=sha(mixed)
+            result=run(pref,mixed,root/'out',root/'config.json')
+            self.assertEqual(sha(mixed),mixed_before)
+
             report=read_json(root/'out/results.json')
             self.assertEqual(result['families'],24)
             self.assertEqual(report['context_count'],96)
@@ -51,3 +65,16 @@ class PilotTests(unittest.TestCase):
             self.assertEqual(report['models']['B2_grouped_oof']['informative']['contexts'],36)
             self.assertFalse((root/'out/manifest.json').exists()) # No fake frozen release.
         self.assertEqual(before,(sha(pref),sha(ratings),sha('data/splits.json')))
+
+    def test_partially_answered_rating_without_reviewer_still_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);mixed=root/'ratings.csv'
+            mixed.write_bytes(Path('pilot/varun/candidate_ratings.csv').read_bytes())
+            with Path('pilot/candidate_ratings_template.csv').open(newline='',encoding='utf-8') as file:
+                reader=csv.DictReader(file);fields=reader.fieldnames;blank=next(reader)
+            with mixed.open('a',newline='',encoding='utf-8') as file:
+                writer=csv.DictWriter(file,fieldnames=fields)
+                writer.writerow(dict(blank,meaning_fidelity='pass'))
+            with self.assertRaisesRegex(ValueError,'annotator_id is required'):
+                run(Path('pilot/varun/preferences.csv'),mixed,root/'out')
+            self.assertFalse((root/'out').exists())

@@ -1,0 +1,17 @@
+{
+  "status": "EXPLORATORY_FEATURE_ABLATION",
+  "date": "2026-12-09",
+  "dataset": "Available late human direct A/B export; same 27/7/19 touched family splits",
+  "disputed_context": "Exclude F069 familiar/scenario as in the primary human follow-up",
+  "variants": ["response_only", "response_audience", "full"],
+  "models": ["B2", "M1", "M2"],
+  "base_config": "configs/ranking.json",
+  "selection": "Unchanged: validation SC, JRA, strict-context agreement, then first grid entry",
+  "test_policy": "Evaluate all nine selected models; no variant selection or tuning on test results",
+  "controls": [
+    "Response-only cannot reverse an A/B preference across audiences.",
+    "Response-plus-audience ignores scenario and relationship wording; its paraphrase-invariance matrix is identically zero.",
+    "Full features preserve the prior implementation and must reproduce its primary human result."
+  ],
+  "interpretation": "Post-hoc diagnostic following test inspection; not a confirmatory superiority test. Hashed interaction block normalization changes with removed features, so effects cannot be assigned solely to information content."
+}

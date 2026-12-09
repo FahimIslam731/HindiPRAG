@@ -1,0 +1,16 @@
+{
+  "status": "RETROSPECTIVE_MECHANISM_AND_SENSITIVITY",
+  "base_config": "configs/ranking.json",
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seeds": [731, 732, 733],
+  "bootstrap_samples": 10000,
+  "models": {"response_audience": ["B2"], "full": ["B2", "M1", "M2"], "blocked_audience": ["B2"], "blocked_relationship": ["B2"], "blocked_scenario": ["B2"], "blocked_full": ["B2"], "factor_shared_global": ["B2"], "factor_shared_block": ["B2"], "factor_split_global": ["B2"], "factor_split_block": ["B2"]},
+  "sensitivities": ["include_disputed", "complete_only"],
+  "sensitivity_models": {"response_audience": ["B2"], "full": ["B2", "M1", "M2"]},
+  "selection": "Unchanged nested inner SC, JRA, strict accuracy, first grid entry",
+  "factorial": "Shared versus partitioned hashing crossed with global versus per-type normalization; all keep response TFIDF, all three interaction types, 8192 total interaction coordinates and final unit interaction norm. Partitioned bins are 2048/2048/4096. Per-type normalization happens before recombination and final normalization.",
+  "sensitivity_policy": "Use all three original outer assignments; complete-only removes F107 without redistributing remaining families. Include-disputed retains the recorded F069 direct vote, not an adjudication. Refit and retune each condition.",
+  "mechanism": "Report held-out original/paraphrase gap changes and M1-to-M2 choice changes, strict fixes/regressions and SC gains/losses. Also fit an outer-training matched M2 with M1 rho/lambda and inner-selected M2 mu; this isolates addition of invariance from changes in rho/lambda. No outer tuning.",
+  "interpretation": "Retrospective diagnostics, not confirmatory causal claims or a validated benchmark. Report every split, contrast and sensitivity; no winner selection."
+}

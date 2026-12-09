@@ -89,7 +89,10 @@ def run(preferences_path, ratings_path, output, config_path='configs/pilot.json'
     output=Path(output)
     if output.exists():
         raise FileExistsError('Use a new pilot experiment directory.')
-    imported=annotations.analyze([preferences_path],[ratings_path])
+    # The shared sheet can contain unanswered expansion/template rows after
+    # the completed pilot. Skip only entirely unanswered records; partially
+    # filled annotations must still pass the normal strict validation.
+    imported=annotations.analyze([preferences_path],[ratings_path],allow_blank=True)
     prefs=sorted(imported['preferences'],key=lambda r:(r['family_id'],r['audience'],r['phrasing']))
     reviewers={r['annotator_id'] for r in prefs}
     if len(reviewers)!=1 or {r['annotator_id'] for r in imported['ratings']} != reviewers:

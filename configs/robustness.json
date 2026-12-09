@@ -1,0 +1,20 @@
+{
+  "status": "RETROSPECTIVE_GROUPED_ROBUSTNESS",
+  "base_config": "configs/ranking.json",
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seeds": [731, 732, 733],
+  "primary_contrast": "response_audience/B2 minus full/B2",
+  "primary_metric": "sc",
+  "primary_seed": 731,
+  "models": {"response_audience": ["B2"], "full": ["B2", "M1", "M2"], "blocked_audience": ["B2"], "blocked_relationship": ["B2"], "blocked_scenario": ["B2"], "blocked_full": ["B2"]},
+  "repeat_models": {"response_audience": ["B2"], "full": ["B2"]},
+  "learning_fractions": [0.25, 0.5, 0.75, 1.0],
+  "learning_subset_seeds": [11, 29, 47],
+  "bootstrap_samples": 10000,
+  "selection": "Pooled inner out-of-fold SC, JRA, strict accuracy, then first grid entry. Missing eligible metric ranks as -1.",
+  "grouping": "Connected components of all 200 original families using template IDs and conservative links; intersect with available direct labels after constructing components.",
+  "label_policy": "Only the late direct A/B human votes; exclude disputed F069 familiar/scenario; missing/tie/none/unclear are not strict labels. No inferred labels from Varun acceptability sets.",
+  "learning_policy": "Primary outer folds, nested prefixes of shuffled outer-training groups; reselect hyperparameters within each subset; 100% reuses the primary run.",
+  "interpretation": "Retrospective resampling after test inspection, not an untouched confirmation. Original held-out experiments remain unchanged. Repeated seeds/subsets are correlated robustness checks, not additional independent observations."
+}
