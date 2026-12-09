@@ -68,7 +68,7 @@ Full labeling then proceeded under an explicitly revised exploratory weak-superv
 
 ### What human labels are available
 
-The newer 209-context private export supersedes the earlier 110-context export. It supplies 52 complete original families and one context of F107. Together with Varun's pilot, the available records verify **76 complete families and one partial family**, not 107 complete families. F025–F054 are absent from the available records.
+Human review progressed consecutively across the original corpus: F001–F024 (96 pilot contexts), F025–F054 (120 additional best-choice judgments), and F055–F107 (209 subsequent contexts, with F107 only partially reviewed). Together these **107 touched family IDs** provide **425 annotated contexts**, covering **106 complete families and one partial family**. The F025–F054 export was reviewed separately and matches the source prompts; it includes 24 conflicting single-winner/"Equally preferred" rationales. The newer 209-context private export supersedes the earlier **110-context export of that same later batch**, not the independent F025–F054 annotations. The three batches use different annotation formats, so the existing direct A/B follow-up below uses only the later 209-context export, not the other 216 preferences.
 
 For the direct A/B experiment, the new export contributes **27 complete training families**, **7 complete validation families**, and **18 complete test families plus one partially labeled test family**. Varun's three-way acceptable sets are not converted into additional direct pairwise training votes.
 
