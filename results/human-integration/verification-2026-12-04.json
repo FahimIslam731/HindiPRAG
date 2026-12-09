@@ -1,0 +1,14 @@
+{
+  "base_main": "de3d068b3fa6db96328aafe2da944e942b56666a",
+  "unit_tests": {"status": "pass", "count": 68, "environment": "temporary virtual environment with requirements-modeling.txt"},
+  "release_structural_validator": "pass; does not assess human judgments",
+  "annotation_csv_validators": "pass for Varun preferences/ratings and Devarchith preferences; no Devarchith ratings or pairs supplied",
+  "snapshot_reproducibility": "pass: byte-identical second private run",
+  "original_source_hashes": "pass; copied Devarchith raw file matches source; snapshot includes all source hashes",
+  "source_prompt_identity_and_unique_contexts": "pass: 216 distinct contexts with expected reviewers and families",
+  "candidate_mapping": "pass: matching review interface maps display aliases to canonical IDs on export; reviewer intent is not established",
+  "data_quality": "24 conflicting rationale/choice records held for human clarification",
+  "splits_and_freeze": "original splits unchanged; no model fitting, tuning or test evaluation; original freeze gate unchanged",
+  "archived_saved_evidence": "pass: 1338 archive entries, 194 run manifest entries, 944 cached judge records and saved metric/statistics recomputation; no inference or fitting",
+  "publication_scan": "no raw Devarchith records, reviewer crosswalks, backups or credentials in intended files"
+}

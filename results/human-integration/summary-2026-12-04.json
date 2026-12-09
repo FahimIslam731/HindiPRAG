@@ -1,0 +1,77 @@
+{
+  "scope": "single-reviewer exploratory; no adjudication; flagged rows excluded from strict analysis",
+  "source_sha256": {
+    "dev_preferences": "09414a49eb8b6984fe684c7e2662128219be698edd08ec7ccb7b145ee75843b2",
+    "varun_preferences": "45296ffce011205317f6293f8d65df1bd6055ef1c5eb11a127a64b52fec9cb1e",
+    "varun_ratings": "76566eb14d89ca20eddafa91f6adf899d555dd1ee3fe3c8385e01bcaa7b50d79",
+    "dataset": "493f8f81d02e90d3185a9de5050eba971567fd763457adb62fb735110ce86792",
+    "splits": "bfef34af5ba1fa3ca10ebfeb4a9ad72afb77442b2d5b7ec19fbd016245fcdbc6"
+  },
+  "coverage": {
+    "families": 54,
+    "contexts": 216,
+    "varun_contexts": 96,
+    "devarchith_contexts": 120,
+    "ambiguous_contexts": 24,
+    "unflagged_contexts": 192,
+    "families_by_split": {
+      "train": 40,
+      "validation": 5,
+      "test": 9
+    },
+    "contexts_by_split": {
+      "train": 160,
+      "test": 36,
+      "validation": 20
+    }
+  },
+  "recorded_preference_distribution": {
+    "C": 42,
+    "B": 61,
+    "tie": 72,
+    "A": 41
+  },
+  "dev_recorded_choices_including_flagged": {
+    "A": 41,
+    "C": 40,
+    "B": 39
+  },
+  "unflagged_preference_distribution": {
+    "C": 29,
+    "B": 56,
+    "tie": 72,
+    "A": 35
+  },
+  "varun_ratings_distributions": {
+    "naturalness_1_to_5": {
+      "3": 8,
+      "5": 228,
+      "2": 46,
+      "1": 4,
+      "4": 2
+    },
+    "meaning_fidelity": {
+      "minor_issue": 2,
+      "pass": 286
+    },
+    "register_fit": {
+      "appropriate": 238,
+      "inappropriate": 48,
+      "borderline": 2
+    }
+  },
+  "explicit_ab": "unavailable",
+  "derived_ab_unflagged": {
+    "unordered": 29,
+    "B": 58,
+    "tie": 66,
+    "A": 39
+  },
+  "original_paraphrase_top_set_consistency_unflagged": {
+    "eligible": 87,
+    "matches": 53
+  },
+  "derived_ab_strict_reversal_families_unflagged": [
+    "F003"
+  ]
+}
