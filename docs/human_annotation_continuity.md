@@ -18,7 +18,7 @@ Of those 120 rows, 24 select one preferred candidate while giving the rationale 
 
 ## Later 209-context batch
 
-The later export covers F055–F106 in full (208 contexts) and F107 familiar/scenario only (one context). The GitHub `report` branch records 209 separately elicited direct A/B judgments and 627 candidate ratings. Its earlier 110-context export is a subset, **not** 110 extra judgments. F069 familiar/scenario contains a discrepancy between the acceptable set and the direct vote; the primary human-only fit excludes that vote and a sensitivity check retains it.
+The later export covers F055–F106 in full (208 contexts) and one reviewed context of F107. The GitHub `report` branch records 209 separately elicited direct A/B judgments and 627 candidate ratings. Its earlier 110-context export is a subset, **not** 110 extra judgments. F069 familiar/scenario contains a discrepancy between the acceptable set and the direct vote; the primary human-only fit excludes that vote and a sensitivity check retains it.
 
 These are sequential, disjoint family ranges, so their annotation **coverage** can be combined without double-counting contexts. Their outcome **formats** differ and cannot be combined as if all 425 contexts had elicited strict A/B votes. The reported direct-human test, feature ablations, nested grouped analysis and mechanism studies continue to use only the 209-context later export, with 191 usable strict pairwise labels in the retrospective analysis after excluding the disputed context. Varun's 96 acceptable-set judgments and the earlier 120 best-choice rows are not part of that direct A/B training population.
 
