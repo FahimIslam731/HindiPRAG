@@ -13,7 +13,7 @@
 
 \title{HindiPRAG: Testing Context-Selective Register Ranking\\
 for Hindi and Hinglish}
-\author{Varun \enspace Devarchith Parashara Batchu \enspace Fahim Abrar Islam \\
+\author{Devarchith Parashara Batchu \enspace Varun \enspace Fahim Abrar Islam \\
   University of California, Davis}
 \newcommand{\spfn}{\operatorname{softplus}}
 
@@ -222,7 +222,7 @@ Using an LLM as a scalable judge permits rapid comparison, but position bias and
 
 \section{Late Human-Label Follow-up}
 \label{sec:latehuman}
-After the AI-supervised study, a paid-review export supplied 209 direct A/B judgments and 627 candidate ratings under account \texttt{devarchith}. It covers 52 complete original families and one partial family. The 110-context export is an earlier subset, not additional data. With the original pilot, 76 complete families are verifiable; F025--F054 are unavailable. The export account does not independently verify annotator identity or independence.
+Human annotation continued across three consecutive batches of the original dataset: 24 complete families in Varun's pilot (F001--F024; 96 contexts); 30 complete families in an earlier first-pass preference CSV (F025--F054; 120 contexts); and 52 complete families plus one context of F107 in a later export (F055--F107; 209 contexts). The combined history therefore covers 106 complete families and one partially reviewed family, or 425 distinct annotated contexts. This is annotation coverage, not a homogeneous binary-label dataset. The F025--F054 file records best-of-three choices without directly elicited A/B comparisons or candidate ratings; 24 single-winner rows have the contradictory rationale ``Equally preferred.'' The later export provides 209 direct A/B judgments and 627 candidate ratings under account \texttt{devarchith}; its previous 110-context export is a subset, not additional data. Accordingly, the experiments below train and evaluate only on the later direct A/B data, without imputation or conversion of the earlier batch. The account ID does not independently verify reviewer identity or independence.
 
 The unchanged split provides 27 labeled training families, seven validation families, and 18 complete test families plus one observed context of F107. The test set has 65 strict direct judgments and 11 families eligible for both JRA and SC. Missing contexts are not imputed. We first evaluate the saved AI-trained models without refitting, then fit matched B2/M1/M2 models on only the new direct human training judgments, using the original grid and validation-selection rule. The earlier pilot's acceptable sets are not treated as equivalent binary votes. Because preliminary test scores had already been inspected, the new training is an exploratory follow-up, not an untouched confirmatory test.
 

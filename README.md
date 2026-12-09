@@ -68,7 +68,7 @@ Full labeling then proceeded under an explicitly revised exploratory weak-superv
 
 ### What human labels are available
 
-The newer 209-context private export supersedes the earlier 110-context export. It supplies 52 complete original families and one context of F107. Together with Varun's pilot, the available records verify **76 complete families and one partial family**, not 107 complete families. F025–F054 are absent from the available records.
+Human annotation was completed in consecutive batches on the same original 200-family dataset: Varun's F001–F024 pilot (24 complete families; 96 contexts), the F025–F054 first-pass preference CSV (30 complete families; 120 contexts), and the later F055–F106 export plus one context of F107 (52 complete and one partial family; 209 contexts). **Combined coverage is 106 complete families and one partial family, totaling 425 distinct reviewed contexts across 107 family IDs.** The earlier F025–F054 CSV is verified (SHA-256 `09414a49eb8b6984fe684c7b145ee75843b2`) but contains best-of-three preferences, not directly recorded A/B votes or candidate ratings. It also has 24 single-winner rows whose reason says "Equally preferred"; those require clarification. The newer 209-context export supersedes an earlier 110-context subset, not the distinct F025–F054 batch. **Direct-human model training and evaluation still use only the 209 directly elicited A/B judgments**; totals from unlike label formats are not silently pooled. See [the annotation continuity note](docs/human_annotation_continuity.md).
 
 For the direct A/B experiment, the new export contributes **27 complete training families**, **7 complete validation families**, and **18 complete test families plus one partially labeled test family**. Varun's three-way acceptable sets are not converted into additional direct pairwise training votes.
 
@@ -292,7 +292,7 @@ Fresh generation requires the pinned model weights and the appropriate runtime. 
 
 ## Drawbacks and unfinished original-proposal work
 
-- **Limited human coverage:** 76 complete families are verifiable; the direct-label training and evaluation use only the newer subset. The fully annotated, independently double-reviewed benchmark was not completed.
+- **Limited human validation:** 106 original families have four reviewed contexts and F107 has one, across consecutive batches, but only the later 209-context batch includes direct A/B votes usable in the reported human ranking experiments. The earlier 120-context batch has unresolved preference rationales; an independently double-reviewed benchmark was not completed.
 - **Reviewer provenance and disagreement:** account identity does not prove who annotated or their independence. F069 remains unresolved. No inter-rater agreement is claimed from disjoint reviewer coverage.
 - **Post-hoc decisions:** the acceptability reinterpretation followed failed judge screens, and the late training followed preliminary test inspection. Both are explicitly exploratory.
 - **AI evaluator bias:** the same GPT-4.1 checkpoint supplied weak targets and generation ratings. Its pilot choices also changed in 3/24 order checks.
