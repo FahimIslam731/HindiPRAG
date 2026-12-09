@@ -7,7 +7,13 @@ from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 
-source=Path('Report/final_report.md').read_text()
+import argparse
+parser=argparse.ArgumentParser()
+parser.add_argument('--date',default='December 2, 2026')
+parser.add_argument('--source',default='Report/final_report.md')
+parser.add_argument('--output-stem',default='Report/final_report')
+args=parser.parse_args()
+source=Path(args.source).read_text()
 styles=getSampleStyleSheet();styles['BodyText'].fontSize=9;styles['BodyText'].leading=12
 styles['BodyText'].spaceAfter=7
 styles['Heading2'].keepWithNext=True
@@ -38,15 +44,15 @@ while i<len(lines):
    if k==0:tex.append(r'\midrule')
   tex += [r'\bottomrule',r'\end{longtable}'];continue
  if line.startswith('# '):
-  story.append(paragraph(line[2:],'Title'));tex += [r'\title{'+texescape(line[2:])+'}',r'\date{December 2, 2026}',r'\maketitle']
+  story.append(paragraph(line[2:],'Title'));tex += [r'\title{'+texescape(line[2:])+'}',r'\date{'+args.date+'}',r'\maketitle']
  elif line.startswith('## '):
   story.append(paragraph(line[3:],'Heading2'));tex.append(r'\section*{'+texescape(line[3:])+'}')
  else:
   story.append(paragraph(line));tex.append(texescape(line)+'\n')
  i+=1
 tex.append(r'\end{document}')
-Path('Report/final_report.tex').write_text('\n'.join(tex)+'\n')
+Path(args.output_stem+'.tex').write_text('\n'.join(tex)+'\n')
 def footer(canvas,doc):
- canvas.saveState();canvas.setFont('Helvetica',8);canvas.drawString(54,32,'HindiPRAG - exploratory AI-supervised study');canvas.drawRightString(558,32,str(doc.page));canvas.restoreState()
-SimpleDocTemplate('Report/final_report.pdf',rightMargin=54,leftMargin=54,topMargin=45,bottomMargin=50).build(story,onFirstPage=footer,onLaterPages=footer)
-print('Rendered Report/final_report.pdf and Report/final_report.tex')
+ canvas.saveState();canvas.setFont('Helvetica',8);canvas.drawString(54,32,'HindiPRAG - exploratory ranking study');canvas.drawRightString(558,32,str(doc.page));canvas.restoreState()
+SimpleDocTemplate(args.output_stem+'.pdf',rightMargin=54,leftMargin=54,topMargin=45,bottomMargin=50).build(story,onFirstPage=footer,onLaterPages=footer)
+print('Rendered '+args.output_stem+'.pdf and .tex')

@@ -12,3 +12,6 @@ releases/
 *_crosswalk.csv
 runs/
 .venv/
+# Private paid-review exports and browser-state backups
+HindiPRAG_completed_reviews_*/
+HindiPRAG_private_backup_*.json

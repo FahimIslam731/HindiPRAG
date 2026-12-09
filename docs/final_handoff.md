@@ -1,5 +1,14 @@
 # Final exploratory project handoff
 
+## December 8 human follow-up
+
+Use `Report/ecs282_report.pdf` for the updated course report and `Report/human_followup.pdf` for the detailed late-label experiments. The original December 2 exploratory report below is preserved as a historical result.
+
+Completed: saved-model evaluation on direct human labels, matched human-only training, and F069 conflict sensitivity. The existing split/grid is unchanged. Only the newer 209-context export is used; it supersedes the 110-context export. Raw reviewer files and per-context outputs remain ignored/private. Reproduce with `python3 -m hindiprag.human_followup --export HindiPRAG_completed_reviews_devarchith_209_contexts --output runs/human-followup-new`. Aggregate results and verification are in `results/human_followup/`. All 70 tests passed; the updated course PDF compiled successfully.
+
+The late subset supplies human test evidence but does not complete independent double review, adjudication, or human generated-response ratings. F025–F054 are still absent from available files. The original public archive predates this follow-up and has not been repackaged with private human judgments.
+
+
 Start with `Report/final_report.pdf` (or editable `Report/final_report.md`). `Report/final_report.tex` is a LaTeX version. `results/exploratory/summary.json` contains machine-readable metrics, denominators, uncertainty and generation diagnostics. All conclusions describe exploratory AI supervision.
 
 ## Reproduce ranking without more API calls

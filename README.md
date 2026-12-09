@@ -1,5 +1,10 @@
 # HindiPRAG — annotation-ready engineering and draft dataset
 
+## Human-label follow-up (December 8)
+
+New direct human A/B judgments now support a separate exploratory follow-up. Saved AI-trained M1/M2 each score 5/11 SC on the human subset; human-only primary fits score 0/11, and the lexical baseline scores 7/11. No robust invariance benefit was observed. All 70 tests pass. See [the human experiment report](Report/human_followup.pdf), [editable results and limitations](Report/human_followup.md), and [aggregate outputs](results/human_followup/summary.json). The course report source/PDF incorporates this update. Raw reviewer exports and per-context human outputs remain private and Git-ignored. The original December 2 results below remain historical.
+
+
 ## Completed exploratory study (December 2)
 
 The full AI-supervised study is complete: 800 weak-target judgments, B1/B2/M1/M2 evaluation, 180 Qwen candidates, shared-pool reranking, and separate AI-only quality ratings. **M2 did not improve over M1:** both scored 9/13 SC and 16/21 JRA. This is not a frozen human benchmark.
