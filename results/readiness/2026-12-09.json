@@ -1,0 +1,38 @@
+{
+  "AI_ranking": "Exact match: metrics, paired statistics, selected parameters, features, weights and predictions.",
+  "human_primary": "Exact match: metrics, paired statistics, selected parameters, features, weights and predictions.",
+  "human_sensitivity": "Exact match: metrics, paired statistics, selected parameters, features, weights and predictions.",
+  "saved_models_on_human": "Exact evaluation match.",
+  "published_aggregates": "Match saved and reproduced evaluations.",
+  "manifest_file_hashes_checked": 222,
+  "preference_caches_verified": 944,
+  "reranking": "All 180 selected system-context outputs reproduced from the shared 180-candidate pools.",
+  "generation_ratings": "All 60 cached rating responses and 180 mapped ratings replayed; means and paired intervals match.",
+  "archive_index_entries_verified": 1338,
+  "status": "PASS",
+  "source_sha256": {
+    "runs/readiness-2026-12-09-ai/evaluation/results.json": "fde39b235ad266d832b4e61560a271ee2798614cfacc3fbf36552a81da2b5e94",
+    "runs/readiness-2026-12-09-human/human_primary/evaluation/results.json": "d9a3d6da0442d06e48ae467a5264fcfd5240437a37696e60db18986683098c76",
+    "runs/readiness-2026-12-09-human/human_sensitivity/evaluation/results.json": "9657aeb55ba359b6cdce055ac6b9cc29d818cb15b0b92abcfd8e25317c6b4854"
+  },
+  "audit_code_sha256": "704f872e750a7faa6aa82495bb55cea3d5ef0f62f5170362502de0f41112c3d0",
+  "date": "2026-12-09",
+  "scope": "Completed exploratory study plus available single-reviewer human follow-up",
+  "tests": {
+    "passed": 73,
+    "failed": 0,
+    "log_sha256": "cb1371231f54d81d737c87fabc48f29a196708f07cf0f00888a7f02786b18edd"
+  },
+  "structural_validation": "PASS; schema and consistency only, not linguistic validity",
+  "javascript_syntax": "PASS: core.js and interface.js",
+  "python_syntax": "PASS: hindiprag, scripts and tests",
+  "report_build": "PASS: cached-resource Tectonic compile; non-fatal underfull-box warnings",
+  "publishable_file_check": "Private reviewer exports and configured API credential excluded; documentation links verified.",
+  "network_inference_requests": 0,
+  "github_ci": "Existing workflow inspected; remote execution requires a push and is not claimed here.",
+  "limitations": [
+    "Original missing human annotations, independent second review, F069 adjudication and human generation ratings remain unresolved.",
+    "Reproduction is exact in the existing local environment; cross-platform bitwise identity is not asserted.",
+    "No fresh judge/generator inference was purchased; original inference is verified from recorded caches."
+  ]
+}

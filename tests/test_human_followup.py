@@ -2,6 +2,8 @@ import csv
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+from hindiprag.data import read_json
 from hindiprag.human_followup import HumanSubset
 
 
@@ -39,3 +41,29 @@ class HumanFollowupTests(unittest.TestCase):
             path=root/'HindiPRAG_pairwise_devarchith.csv'
             text=path.read_text();path.write_text(text+text.splitlines()[1]+'\n')
             with self.assertRaisesRegex(ValueError,'Duplicate'):HumanSubset(root)
+
+    def test_candidate_rating_reviewer_must_match(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            path=root/'HindiPRAG_candidate_ratings_devarchith.csv'
+            with path.open() as f:rows=list(csv.DictReader(f))
+            rows[0]['annotator_id']='another_reviewer'
+            with path.open('w',newline='') as f:
+                w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+            with self.assertRaisesRegex(ValueError,'reviewer differs'):HumanSubset(root)
+
+    def test_duplicate_family_across_splits_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            splits=read_json('data/splits.json')
+            splits['splits']['test'].append('F069')
+            with patch('hindiprag.human_followup.read_json',return_value=splits):
+                with self.assertRaisesRegex(ValueError,'split coverage'):HumanSubset(root)
+
+    def test_pilot_cannot_move_to_test(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.fixture(root)
+            splits=read_json('data/splits.json')
+            splits['splits']['train'].remove('F001');splits['splits']['test'].append('F001')
+            with patch('hindiprag.human_followup.read_json',return_value=splits):
+                with self.assertRaisesRegex(ValueError,'pilot must remain'):HumanSubset(root)

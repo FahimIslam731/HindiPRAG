@@ -32,12 +32,28 @@ class HumanSubset:
             if r['annotator_id']!=preferences[key]['annotator_id'] or not r['rationale'].strip():raise ValueError('Reviewer/rationale mismatch.')
             index[key]=r
         if set(index)!=set(preferences):raise ValueError('Direct comparison coverage mismatch.')
+        if len({r['annotator_id'] for r in rows}) != 1:
+            raise ValueError('Expected one reviewer account for this single-reviewer experiment.')
         rated=Counter((r['family_id'],r['audience'],r['phrasing']) for r in validated['ratings'])
         if set(rated)!=set(index) or any(n!=3 for n in rated.values()):raise ValueError('Incomplete candidate ratings.')
+        candidates={}
+        for r in validated['ratings']:
+            key=tuple(r[k] for k in ('family_id','audience','phrasing'))
+            if r['annotator_id'] != index[key]['annotator_id']:
+                raise ValueError('Candidate-rating reviewer differs from the direct comparison.')
+            candidates.setdefault(key,set()).add(r['candidate_id'])
+        if any(ids != {'A','B','C'} for ids in candidates.values()):
+            raise ValueError('Each context requires one rating for each of A/B/C.')
         families={r['family_id']:r for r in jsonl('data/draft/families.jsonl')}
         split_manifest=read_json('data/splits.json')
         if split_manifest['dataset_sha256']!=sha('data/draft/families.jsonl'):raise ValueError('Split source changed.')
-        full=split_manifest['splits'];assignment={f:s for s,ids in full.items() for f in ids}
+        full=split_manifest['splits']
+        flat=[f for ids in full.values() for f in ids]
+        if set(full) != {'train','validation','test'} or len(flat) != len(set(flat)) or set(flat) != set(families):
+            raise ValueError('Invalid or duplicated split coverage.')
+        if not {f'F{i:03}' for i in range(1,25)} <= set(full['train']):
+            raise ValueError('Original human pilot must remain in training.')
+        assignment={f:s for s,ids in full.items() for f in ids}
         linked=components(families,split_manifest.get('conservative_links',[]));groups={}
         for f,s in assignment.items():
             if groups.setdefault(linked[f],s)!=s:raise ValueError('Template leakage.')
