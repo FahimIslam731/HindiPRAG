@@ -1,5 +1,11 @@
 # Code, evaluation and reproducibility audit — December 9, 2026
 
+Current follow-up: [mechanism report](../Report/mechanism_findings.md) and [verification](../results/mechanism/verification.json). The full suite passes 86 tests; the two mechanism tests were also rerun after adding the exact block-scale check. Earlier audit records below describe their historical revisions.
+
+Earlier extension: [robustness report](../Report/robustness.md) and [verification](../results/robustness/verification.json) supersede this historical checkpoint for current code. The full suite passes 84 tests. Original audit evidence below remains a record of its earlier revision.
+
+This checkpoint precedes the later feature ablation. See [the ablation report](../Report/feature_ablation.md) and [77-test verification](../results/feature_ablation/verification.json) for the subsequent changes and results.
+
 **Status: ready to push within the documented exploratory scope.** This audit does not complete the missing original-proposal human annotation or certify linguistic validity. It checks the code, available inputs, saved inference evidence, evaluations and reported results. No changes were pushed during the audit.
 
 ## Fixes made

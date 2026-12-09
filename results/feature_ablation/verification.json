@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "tests_passed": 77,
+  "independent_metric_recomputations": 18,
+  "model_file_hashes_verified": 15,
+  "full_control_exact_reproduction": true,
+  "API_requests": 0,
+  "protocol_sha256": "1a5db6308ef635048f1f8b0a9ca03baa35ea5c4fc3e785dfc98e139b1636fe80",
+  "summary_sha256": "7042b4664cab123525833da8a5f6072bacd0c63696f888674ad2c9f8cedeb7d1",
+  "course_report_sha256": "d9be2f59522d432789f172291d7f8a4d633163fff49b406800bf946091473926",
+  "feature_source_sha256": "46cf376eb2173bd9b18e4acaa0eaf226130805a02087c8cdd7df6d0a4a04d361",
+  "test_log_sha256": "3284ab83ba0235c1e15e498da519ea6a72937b8ba1d0d046e477a88b2b150d4a"
+}

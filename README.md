@@ -4,6 +4,12 @@ HindiPRAG is a course research project investigating how a response-selection mo
 
 **The central finding is negative:** adding paraphrase-invariance regularization did not improve the primary selective-consistency outcome over reversal-margin training in either the original AI-supervised experiment or the primary human-label follow-up. The repository includes the implementation, authored dataset, protocols, saved results, and reports supporting that conclusion.
 
+A later exploratory feature ablation found a useful improvement: response-plus-audience features reached **7/11 human SC**, compared with **0/11 for full features**, while B2 strict agreement rose from **37/65 to 49/65**. This supports investigating a simpler representation; it does not establish an M2 invariance benefit. See [the ablation report](Report/feature_ablation.md).
+
+A subsequent **grouped nested cross-validation study** uses all 53 families with direct human A/B judgments (191 usable strict labels). Audience B2 reaches **15/24 SC and 138/191 strict agreement**, versus **6/24 and 125/191** for original full B2. The audience advantage persists across three fixed outer splits; independently normalized full interaction blocks recover 15/24 SC in the primary split. This provides stronger retrospective evidence about representation design, not a new independently validated benchmark. [Methods, learning curves and complete results](Report/robustness.md).
+
+The [separate mechanism and sensitivity report](Report/mechanism_findings.pdf) ([Markdown](Report/mechanism_findings.md)) goes further: a fixed 2×2 normalization/hashing comparison, repeated block and M1/M2 evaluations, score-to-choice diagnostics, and disputed-vote/incomplete-family sensitivity checks. With shared hashing held fixed, per-type normalization raises SC from **6/24, 3/24, 4/24** to **12/24, 11/24, 8/24** across the three splits. Original full M1 scores **6/24, 8/24, 6/24**, versus M2’s **8/24, 10/24, 6/24**: modest split-dependent gains, not a replacement for the original held-out result.
+
 This is an **exploratory study with limited human evaluation**, not a fully human-validated benchmark or a production dialogue system.
 
 **Start here:** [Course report PDF](Report/ecs282_report.pdf) · [Human follow-up](Report/human_followup.md) · [Results](#results-and-interpretation) · [Quick start](#quick-start) · [Reproduction](#reproducing-the-experiments) · [Progress history](PROGRESS.md)
@@ -72,7 +78,7 @@ One F069 training context has an unresolved discrepancy between the three-way an
 
 ### Matched models
 
-All learned rankers score a context–response pair with a linear function. They use the same training examples and feature representation:
+All learned rankers score a context–response pair with a linear function. Within each matched B2/M1/M2 comparison, training examples and feature representation are shared. The original full representation uses:
 
 - Separate character 2–5-gram TF-IDF features for contexts and responses.
 - Hashed interactions between response tokens and scenario tokens, audience categories, and relationship descriptions.
@@ -143,6 +149,20 @@ Retaining the disputed F069 vote changes human-trained M2 to **1/11 SC and 38/65
 
 The small human-only fits generalize poorly on this subset. Their training coverage differs substantially from the AI-trained models, so this is not a causal comparison of human versus AI label quality. Likewise, the AI-label and human-label tables have different targets and eligible populations; their percentages should not be subtracted as a controlled performance drop. [Detailed human analysis](Report/human_followup.md) · [Aggregate results](results/human_followup/summary.json).
 
+### Exploratory feature ablation
+
+All three feature sets were tested with the same direct human data, F069 exclusion, splits and validation grid. All nine selected models are reported after 42 fits; no variant was promoted to a new primary system based on test scores.
+
+| Features | B2 strict agreement | M1/M2 strict agreement | SC for B2/M1/M2 |
+| --- | --- | --- | --- |
+| Response only | 35/65 | 35/65 each | 0/11 each |
+| Response + audience interactions | **49/65** | **47/65 each** | **7/11 each** |
+| Full original representation | 37/65 | 37/65 each | 0/11 each |
+
+The audience-interaction variants match B1's 7/11 SC while exceeding its 35/65 strict agreement. Their invariance matrix is zero by construction, so M1 and M2 have identical weights. In the full variant, M2 reduces mean paraphrase-gap variation by about 8.8% but changes none of the 76 test-context choices. This helps explain why score smoothing did not improve SC.
+
+The full-feature control reproduced its earlier results and weights exactly. The observed gain is exploratory: test results were previously inspected, validation has only three SC-eligible families, and removing interactions changes normalization and hash collisions as well as information access. [Detailed ablation and diagnostics](Report/feature_ablation.md) · [Aggregate results](results/feature_ablation/summary.json).
+
 ### Generation result
 
 **61/180 candidates hit the token cap.** AI quality means were approximately **1.2–1.4 out of 5**, and the paired intervals showed no clear improvement from reranking. Poor candidate pools limited the selection task. These results do not establish a human-rated quality benefit.
@@ -164,7 +184,7 @@ python3 -m hindiprag --help
 python3 -B -m unittest discover -s tests -v
 ```
 
-The December 9 readiness audit passed **73 tests** and exactly reproduced the saved AI and human experiments in the local environment. See [the audit record](docs/readiness_audit.md) for artifact, cache and report-build checks. Structural validation checks schema and cross-file consistency; it does not certify linguistic quality or reviewer independence.
+The latest full suite passed **86 tests**, including grouped-fold isolation, nested learning subsets, train-only vocabulary fitting, and block-feature checks. The robustness run completed **1,170 optimizer fits**; saved-model predictions, fold metrics and aggregate results are independently recomputed by `scripts/verify_robustness.py`. The earlier December 9 readiness audit passed 73 tests and exactly reproduced the saved AI and human experiments in the local environment. See [the audit record](docs/readiness_audit.md) for artifact, cache and report-build checks. Structural validation checks schema and cross-file consistency; it does not certify linguistic quality or reviewer independence.
 
 Run a small end-to-end experiment without credentials or private annotations:
 
@@ -220,6 +240,47 @@ python3 -m hindiprag.human_followup \
 ```
 
 This runs saved-model evaluation, primary human-only training, and the F069 sensitivity experiment. The private export is **not in the repository or public archive**; without it, readers can inspect public aggregate results but cannot independently rerun this part. Individual votes and predictions remain in ignored `runs/` directories. The script does not merge the older overlapping export or infer missing labels.
+
+To reproduce the feature ablation, first ensure `runs/human-followup-2026-12-08/human_primary` exists as the unchanged full-feature control. If necessary, run the human-follow-up command above with `--output runs/human-followup-2026-12-08` to create it, then:
+
+```bash
+python3 -m hindiprag.ablation \
+  --export HindiPRAG_completed_reviews_devarchith_209_contexts \
+  --output runs/reproduced-feature-ablation
+```
+
+The [ablation protocol](configs/feature_ablation.json) fixes the variants and selection policy. Per-context outputs remain private; only aggregates are published.
+
+To reproduce grouped nested evaluation, block controls and learning curves (private direct-label export required; no API calls):
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m hindiprag.robustness \
+  --export HindiPRAG_completed_reviews_devarchith_209_contexts \
+  --output runs/robustness-reproduced
+python3 scripts/verify_robustness.py \
+  --export HindiPRAG_completed_reviews_devarchith_209_contexts \
+  --root runs/robustness-reproduced
+```
+
+To regenerate the aggregate tables and learning-curve figure, install `requirements-analysis.txt`, then run `python3 scripts/report_robustness.py --root runs/robustness-reproduced`. The plotting dependency is optional for training and verification.
+
+To reproduce the mechanism controls, repeated objectives and both annotation sensitivities:
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m hindiprag.mechanism \
+  --export HindiPRAG_completed_reviews_devarchith_209_contexts \
+  --output runs/mechanism-reproduced
+python3 scripts/verify_mechanism.py \
+  --export HindiPRAG_completed_reviews_devarchith_209_contexts \
+  --root runs/mechanism-reproduced
+python3 scripts/report_mechanism.py --root runs/mechanism-reproduced
+```
+
+See [the mechanism protocol](configs/mechanism.json) and [aggregate results](results/mechanism/summary.json). The separate report includes PDF-rendering instructions. Original split assignments are preserved in sensitivity analyses; complete-only removes the partial family without redistributing other families. No new labeling or paid inference is required.
+
+
+The [fixed robustness protocol](configs/robustness.json) records folds, seeds, model comparisons and selection rules. Original held-out results are preserved. [Aggregate results](results/robustness/summary.json) and [learning curves](results/robustness/learning_curves.png) are public; annotations and per-family predictions remain private. Without the private export, readers can inspect aggregates and run software tests but cannot independently retrain the human-supervised experiments.
+
 
 ### 5. Rerun inference or build reports
 

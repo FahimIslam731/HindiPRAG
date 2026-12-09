@@ -9,7 +9,7 @@
 \usepackage[T1]{fontenc}
 \ifdefined\XeTeXversion\else\usepackage[utf8]{inputenc}\fi
 \usepackage{microtype}
-\usepackage{amsmath,booktabs}
+\usepackage{amsmath,booktabs,graphicx}
 
 \title{HindiPRAG: Testing Context-Selective Register Ranking\\
 for Hindi and Hinglish}
@@ -21,6 +21,7 @@ for Hindi and Hinglish}
 \maketitle
 \begin{abstract}
 A response can preserve the intended meaning yet use an inappropriate register for its addressee. We study whether a ranker can change its preference when the relationship changes while remaining stable under a meaning-preserving paraphrase. HindiPRAG comprises 200 authored scenario families with 800 English contexts and Romanized Hindi or Hinglish responses. A single-reviewer human pilot did not support a larger human-validated experiment, so we trained and evaluated matched linear rankers against GPT-4.1 preferences on family-grouped splits. Adding paraphrase-gap regularization to reversal-margin supervision changed neither selective consistency (9/13 eligible test families) nor joint reversal accuracy (16/21). A lexical baseline performed better on both conditional measures, despite lower agreement across all strict contexts. Reranking samples from Qwen3-0.6B did not clearly improve model-rated response quality. A late single-reviewer follow-up evaluates the saved models on 65 strict human-labeled test contexts and fits additional rankers on 27 human-labeled training families. Neither primary comparison supports an invariance benefit; these limited human results remain exploratory.
+ An exploratory audience-interaction ablation improves human SC to 7/11, while the full representation remains at 0/11; this motivates further testing of representation complexity.
 \end{abstract}
 
 \section{Introduction}
@@ -251,13 +252,94 @@ F069's familiar original lists A/C in the three-way question but selects B in th
 
 Table~\ref{tab:latehuman} provides no robust evidence for an invariance benefit. The saved AI-trained models generalize better than these small human-only fits on this subset, but the training conditions differ in size and coverage; this is not a causal comparison of label quality. Human-trained M1/M2 match 29/33 familiar strict cases but only 8/32 respectful cases. The baseline remains strongest on SC. One reviewer per context, non-random coverage, only three SC-eligible validation families, and prior test inspection limit the conclusions. These new labels do not supply independent human ratings of generated responses or inter-rater agreement.
 
+
+\section{Exploratory Feature Ablation}
+\label{sec:featureablation}
+To investigate the weak human-only result, we recorded a subsequent exploratory ablation before fitting three representations: response TF--IDF alone, response TF--IDF with audience--response interactions, and the original full representation. All use the same human training/validation/test assignments, exclusion of the disputed F069 context, and original grid and validation-selection rule. We report all nine selected models after 42 fits. Earlier test inspection makes this a post-hoc diagnostic.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+Features & Model & JRA & SC & Strict human agreement \\
+\midrule
+Response only & B2 & 0/11 & 0/11 & 35/65 \\
+Response only & M1 & 0/11 & 0/11 & 35/65 \\
+Response only & M2 & 0/11 & 0/11 & 35/65 \\
+Response + audience & B2 & 7/11 & 7/11 & 49/65 \\
+Response + audience & M1 & 7/11 & 7/11 & 47/65 \\
+Response + audience & M2 & 7/11 & 7/11 & 47/65 \\
+Full features & B2 & 1/11 & 0/11 & 37/65 \\
+Full features & M1 & 1/11 & 0/11 & 37/65 \\
+Full features & M2 & 1/11 & 0/11 & 37/65 \\
+\bottomrule
+\end{tabular}
+\caption{Feature ablation on the same direct-human test subset. Response-only cannot reverse; response-plus-audience has an identically zero paraphrase penalty.}
+\label{tab:featureablation}
+\end{table*}
+
+Response-plus-audience reaches 7/11 SC for B2, M1 and M2, compared with 0/11 for the full variants (Table~\ref{tab:featureablation}). B2 strict agreement increases from 37/65 to 49/65; the reduced model matches the lexical baseline's SC count and exceeds its 35/65 strict agreement. For each objective, the exploratory SC gain is 63.6 percentage points, with a family-bootstrap interval [36.4,90.9] and raw McNemar $p=0.015625$. These correlated, unadjusted post-hoc comparisons are not independent confirmations. Both audience-only and full representations achieve 2/3 validation SC, illustrating the limited resolution of seven validation families.
+
+Two controls constrain interpretation. Response-only scores cannot change across relationships, so zero JRA/SC is inevitable. Audience-only interactions do not see paraphrase wording, so their invariance penalty is zero and selected M1/M2 weights are identical. This is stability by construction, not a learned invariance advantage. In the full representation M2 reduces mean absolute paraphrase gap change from 0.1396 to 0.1274 across 19 test families (about 8.8\%), but changes none of the 76 choice signs: SC stays at zero. Smoothing gaps did not correct preference direction.
+
+The full context-only TF--IDF block cancels in pairwise score differences; the extra predictive context information is in the hashed scenario/relationship interactions. Both interaction variants use 8,192 bins, but active features, collisions and normalization differ. Thus the ablation is consistent with the richer representation generalizing poorly in this small sample, without proving that context information is intrinsically harmful. The full-feature control reproduces the earlier model weights and outcomes exactly. No test-based retuning or replacement of the original primary result was performed.
+
+
+\section{Retrospective Grouped Robustness}
+\label{sec:robustness}
+With no further annotation available, we conducted a separately recorded resampling study on all 53 families with direct human A/B votes: 52 complete families and one partial family, 191 strict labels after the disputed-context exclusion, 28 JRA-eligible families and 24 SC-eligible families. Varun's acceptability labels remain a different task. The original held-out experiments are unchanged; pooling their partitions here does not create a fresh confirmation set.
+
+Five outer folds hold out connected template groups. Three inner folds select hyperparameters by pooled SC, then JRA, then strict accuracy, with first-grid-entry tie breaking. All feature fitting is confined to the relevant training fold. Components are constructed on all 200 families before intersecting with direct-label coverage; these 53 families occupy distinct components. Fold assignment uses group sizes, not outcomes. The original grid and optimizer are retained. Seed 731 evaluates all variants; seeds 732/733 repeat only the declared audience-B2 versus full-B2 contrast.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Representation / objective & JRA & SC & Strict agreement \\
+\midrule
+Audience B2 & 18/28 & 15/24 & 138/191 \\
+Original full B2 & 9/28 & 6/24 & 125/191 \\
+Original full M1 & 10/28 & 6/24 & 128/191 \\
+Original full M2 & 10/28 & 8/24 & 129/191 \\
+Separate audience B2 & 16/28 & 14/24 & 132/191 \\
+Separate audience + relationship B2 & 18/28 & 15/24 & 138/191 \\
+Separate audience + scenario B2 & 15/28 & 12/24 & 133/191 \\
+Separate full B2 & 17/28 & 15/24 & 138/191 \\
+Lexical B1 & 15/28 & 14/24 & 86/191 \\
+Always A & 0/28 & 0/24 & 120/191 \\
+Always B & 0/28 & 0/24 & 71/191 \\
+\bottomrule
+\end{tabular}
+\caption{Primary-seed nested out-of-fold results. Each available family is held out once. These are retrospective diagnostics, not an independently validated benchmark.}
+\label{tab:robustness}
+\end{table*}
+
+The block controls reserve 2,048 audience, 2,048 relationship and 4,096 scenario columns, normalizing each block independently and zeroing omitted blocks. Adding a block cannot change the audience representation. This controls dilution and cross-block collisions together; it does not isolate normalization from hash allocation relative to the original design, and total vector norms change with block inclusion.
+
+Audience B2 reaches 15/24 SC versus 6/24 for original full B2 (Table~\ref{tab:robustness}). Separate full blocks also reach 15/24 SC and 138/191 strict agreement. Context information therefore need not be removed to recover performance in this run; the shared interaction design is a plausible contributor to the earlier weakness. The audience-minus-full SC difference is 37.5 percentage points, with paired component-bootstrap interval [20.8,58.3]. This interval is conditional on fitted out-of-fold models and does not include training or model-selection uncertainty. Across seeds 731/732/733, audience B2 SC is 15/24, 14/24, 16/24; original full B2 SC is 6/24, 3/24, 4/24. Repeated seeds reuse the same families and are not independent replications.
+
+Full M2 minus M1 has a small SC difference of 8.3 percentage points, interval [0.0,20.8]. This does not establish an invariance benefit or replace the original negative held-out result.
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../results/robustness/learning_curves.pdf}
+\caption{Learning curves using the primary outer folds. Each smaller training subset gets fresh inner tuning and feature fitting. Lines are means over three nested group-subset seeds; shading is the min--max range, not a confidence interval. The full-data point reuses the primary fit.}
+\label{fig:learningcurves}
+\end{figure*}
+
+Learning curves retain 25/50/75/100\% of each outer training pool. Three fixed subset seeds define nested group prefixes at the smaller fractions; hyperparameters are reselected inside every subset. Figure~\ref{fig:learningcurves} reports every setting. These curves describe sample sensitivity without extrapolating beyond observed data. Together, nested tuning, split repeats and block controls strengthen the methodological analysis, while prior inspection, limited coverage and single-reviewer supervision remain unresolved limitations.
+
+\paragraph{Further mechanism controls.}
+A separate follow-up report, \texttt{mechanism\_findings.pdf}, documents a fixed $2\times2$ hashing/normalization comparison, three-split block and objective repeats, matched-loss diagnostics, and annotation sensitivities. Keeping shared hashing and final unit interaction norm fixed, per-type normalization increases SC from 6/24, 3/24 and 4/24 to 12/24, 11/24 and 8/24 across seeds 731/732/733. Separate hashing under global normalization reaches only 5/24, 2/24 and 3/24. This points to relative feature weighting as a concrete contributor to the original representation's weakness. Full M1 reaches 6/24, 8/24 and 6/24; full M2 reaches 8/24, 10/24 and 6/24. These modest, split-dependent changes do not replace the original held-out result. The separate report distinguishes score smoothing from corrected choices and preserves the retrospective interpretation.
+
 \section{Conclusion and Future Work}
 
 A paraphrase-gap penalty did not improve the primary held-out decision metric in this study. Reversal-margin supervision improved overall agreement with the AI targets in this run, but a lexical rule remained stronger on the subset that required a strict, consistent reversal. The generation check likewise did not demonstrate a quality improvement. Taken together, the results suggest measuring what a register model does beyond reading explicit style markers, not inferring that no invariance technique can help Hindi or Hinglish.
 
 The main limitation is the absence of a representative, independently double-reviewed human benchmark: the late single-reviewer subset adds human evidence but cannot establish general judge validity. The authored English prompts, Romanized candidates, fixed A/B design, and incomplete semantic duplicate review also limit generalization. Family-level resampling preserves linkage among contexts but does not capture dependence across similar families or uncertainty in the judge's labels.
 
-A follow-up should first collect separate labels for acceptability and relative preference from two independent Hindi-proficient reviewers, predefine the handling of ties and disagreements, and report eligibility before fitting models. Harder families should include markers shared across candidates, cases where informal language does not fit even with a friend, and matched no-reversal controls. A response-only baseline and an audience-only interaction ablation would help quantify how much information the learned ranker gains from scenario wording. Finally, rating complete generation pools would estimate attainable quality before comparing rerankers; a stronger generator and independent human evaluation could then test whether any ranking gains transfer.
+A follow-up should first collect separate labels for acceptability and relative preference from two independent Hindi-proficient reviewers, predefine the handling of ties and disagreements, and report eligibility before fitting models. Harder families should include markers shared across candidates, cases where informal language does not fit even with a friend, and matched no-reversal controls. The exploratory feature ablation suggests a simpler audience-interaction representation deserves replication on an untouched test set; it does not validate the invariance hypothesis. Finally, rating complete generation pools would estimate attainable quality before comparing rerankers; a stronger generator and independent human evaluation could then test whether any ranking gains transfer.
 
 \paragraph{Reproducibility.}
 The project repository contains the authored families, fixed splits, weak-label protocol, configuration, predictions, generated selections, and evaluator ratings. The cached run allows ranking from saved model judgments without further hosted inference. The original human pilot and the model-judged artifacts are stored separately.

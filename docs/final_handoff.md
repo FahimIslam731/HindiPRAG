@@ -1,5 +1,14 @@
 # Final exploratory project handoff
 
+Latest follow-up: [mechanism and sensitivity PDF](../Report/mechanism_findings.pdf) and [Markdown](../Report/mechanism_findings.md). This separate report isolates normalization from hash allocation, repeats all block/objective comparisons on three splits, diagnoses M2 score and choice changes, and checks both existing annotation decisions. Per-type normalization improves SC in all three splits; M2’s SC gain is small and split-dependent. The latest full software suite passes 86 tests. See [verification](../results/mechanism/verification.json) for saved-artifact checks.
+
+Earlier code-only extension: [grouped robustness report](../Report/robustness.md). Completed 1,170 fits with five-fold outer/three-fold inner evaluation, three fixed split seeds, independent feature blocks and nested learning curves. Primary audience B2 SC is 15/24 versus original full B2 6/24; separate full blocks reach 15/24. All 84 tests pass. This uses existing direct human votes only and preserves the original negative held-out M2 comparison. Full current results are retrospective, not a new benchmark validation.
+
+## December 9 feature ablation
+
+The current course report also includes the feature ablation. Read `Report/feature_ablation.pdf` or its Markdown source and `results/feature_ablation/summary.json`. Response-plus-audience reaches 7/11 SC versus full features' 0/11 on the same human subset; this does not rescue the M2 hypothesis because reduced-feature M1 and M2 are identical by construction. All 77 tests passed, the full-feature control reproduced prior weights exactly, and all metrics were independently checked from saved predictions. The earlier reports/audit below are historical checkpoints. Reproduction commands are in the README and ablation report.
+
+
 ## December 8 human follow-up
 
 Use `Report/ecs282_report.pdf` for the updated course report and `Report/human_followup.pdf` for the detailed late-label experiments. The original December 2 exploratory report below is preserved as a historical result.
